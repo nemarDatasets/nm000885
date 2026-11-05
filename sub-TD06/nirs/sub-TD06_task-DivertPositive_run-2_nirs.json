@@ -1,0 +1,58 @@
+{
+  "TaskName": "DivertPositive",
+  "SamplingFrequency": 8.13008,
+  "NIRSChannelCount": 268,
+  "NIRSSourceOptodeCount": 134,
+  "NIRSDetectorOptodeCount": 134,
+  "RecordingDuration": 115.253,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 134,
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array",
+  "FactsProvenance": {
+    "device": {
+      "Value": "Shimadzu LABNIRS",
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)",
+      "Quote": "A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz)."
+    },
+    "hb_unit": {
+      "Value": "mM*cm",
+      "Confidence": "software-convention",
+      "Source": "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/sources/c297-e089.pdf); Noah et al. 2015 JoVE 100:e52116, doi:10.3791/52116, PMC4544944 (LABNIRS; Hirsch lab + Shimadzu co-authors)",
+      "Quote": "Brochure p.4 \"the change in Hb (change in Hb concentration multiplied by the path length) is determined instead\"; p.13 axis \"Hb concentration fluctuations (mM cm)\"; Noah 2015: \"total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830\"",
+      "Note": "Release README (a release file (.md):) \"csv files containing oxyhemoglobin, deoxyhemoglobin, and total concentration for each channel\"; Column 4/5/6 = oxy/deoxy/total of ch1, 134 channels (Hirsch-lab Shimadzu text export, same format as dryad 2ngf1vj10/dz08kps16). Row t=0.123 of data/fnirs_FEP_15_Direct_Negative_run2.csv: -4.7784 + 3.0852 = -1.6932 = total (vendor triplet not rescaled). Loadcheck (R6/loadcheck/dryad_10_5061_dryad_gxd2547xn.json) median |x| hbo 0.0251, hbr 0.0253 = Shimadzu mM cm scale; a few channels reach |x|~5 (saturated/poor-contact channels, not a scale change). Noah 2015 labels the unit \"μM cm\", but its coefficients equal the pseudo-inverse of the Prahl (omlc.org) decadic extinction coefficients in mM^-1 cm^-1 (computed -1.41/0.66/1.49 and 1.82/-0.28/-1.09 vs Shimadzu -1.49/0.60/1.48 and 1.85/-0.24/-1.09; R6/facts/fu1/coef_check.txt), i.e. the output is mM*cm per absorbance unit; μM*cm would need x1000. The brochure axis \"mM cm\" decides; Noah's label is treated as a typo. Paper: \"The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation.\" (no unit given)."
+    },
+    "wavelengths": {
+      "Value": [
+        780,
+        805,
+        830
+      ],
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)",
+      "Quote": "Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm, and each detector measured the amount of light that was not absorbed."
+    },
+    "sampling_frequency": {
+      "Value": 8.13,
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)",
+      "Quote": "at a sampling rate of 123 ms (8.13 Hz)",
+      "Note": "csv time column steps 0.123 s; loadcheck sfreq 8.1318."
+    },
+    "layout": {
+      "Value": "col1 time (s), col2 trigger (>0 and <3000 = stimulus onset), col3 empty, then oxy,deoxy,total per channel for 134 channels",
+      "Confidence": "stated",
+      "Source": "a release file (.md)",
+      "Quote": "Column 2 is trigger. ... those with a trigger value >0 and < 3000, which indicates the onset of the stimulus. * Column 3 is empty (no information) * Column 4 is the oxyhemoglobin concentration of ch1."
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": "27.5 (head circ. <56.5 cm) or 30 (>56.5 cm)",
+        "dpf": null
+      },
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)",
+      "Quote": "The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm."
+    }
+  }
+}

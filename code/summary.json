@@ -1,0 +1,12 @@
+{
+  "id": "dryad_10_5061_dryad_gxd2547xn",
+  "cid": "dryad:10.5061/dryad.gxd2547xn",
+  "format": "table",
+  "n_selected": 373,
+  "n_ok": 373,
+  "n_fail": 0,
+  "subjects": 47,
+  "hours": 11.937,
+  "rt_all": true,
+  "converter_commit": "a592a70c51"
+}

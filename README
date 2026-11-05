@@ -1,0 +1,86 @@
+# Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Schizophrenia is a severe psychiatric disorder associated with a wide range of cognitive and neurophysiological dysfunctions and long-term social difficulties. Early detection is expected to reduce the burden of disease by initiating early treatment. In this paper, we test the hypothesis that the [...]
+
+## Source
+
+- Repository: dryad (dryad:10.5061/dryad.gxd2547xn)
+- Dataset DOI: https://doi.org/10.5061/dryad.gxd2547xn
+- URL: https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn
+- Creators (repository metadata): Hirsch, Joy; Sing, Rahul; Zhang, Yanlei; Bhaskar, Dhananjay; Srihari, Vinod; Tek, Cenk; Zhang, Xian; Noah, J. Adam; Krishnaswamy, Smita
+- Publication year: 2025
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.3389/fpsyt.2025.1518762 (Deep multimodal representations and classification of first-episode psychosis via live face processing) [paper link (confirmed, repo;reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 373 of 373 selected (table files in the release); subjects: 47; total duration: 11.937 h.
+- fNIRS recording files found by the census, by format: {'table': 373}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 592, 'csv#': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): DirectNegative, DirectPositive, DivertNegative, DivertPositive.
+- Device (census): Shimadzu.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 49982, 'NIRSCWHBR': 49982, 'MISC': 49982}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 47 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Release README: 'SUBJECTCLASS indicates the type of subject, which can be either a TD (typically developed) individual or a FEP (First Episode Psychosis) patient.' Subject labels keep the TD/FEP class and number (TD01-TD31, FEP01-FEP21 in the release).
+- Release README: 'For TD, it ranges from 01 to 31, and for FEP patients it ranges from 01 to 21. Note that the missing numbers indicate that there were excessive motion artifacts and we had to discard the corresponding recordings.' These are subject numbers, not ages.
+- Paper (doi:10.3389/fpsyt.2025.1518762), scope as stated there and possibly a subset of this release: 'Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2±4.1 years) and 19 typical controls'. No per-subject demographics are in the release.
+- Census value, population: possibly clinical (text mentions clinical/disorder/patient) (source: metadata text).
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Headerless Shimadzu-derived CSV per run: column 1 time (s), column 2 trigger, column 3 empty, then 134 channels x (oxy, deoxy, total) haemoglobin concentration (README 'DATA-SPECIFIC INFORMATION').
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 373 of 373 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: HbT is not HbO+HbR in this release (review l9: max |HbT-(HbO+HbR)| = 4.66 vs max |HbO| = 12.87 in sub-FEP01 DirectNegative run-1), so it is kept, in /nirs/data2); hemoglobin values are in mM.cm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/sou)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from stated by the associated paper (https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)); signal table without a probe layout: source/detector indices are the table channel numbers.
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Device | Shimadzu LABNIRS | https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048) | A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz). | paper |
+| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/... | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830" | software-convention |
+| Wavelengths (nm) | 780, 805, 830 | https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048) | Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm, and each detector measured the amount of light that was not absorbed. | paper |
+| Sampling frequency (Hz) | 8.13 | https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048) | at a sampling rate of 123 ms (8.13 Hz) | paper |
+| Channel layout | col1 time (s), col2 trigger (>0 and <3000 = stimulus onset), col3 empty, then... | a release file (.md) | Column 2 is trigger. ... those with a trigger value >0 and < 3000, which indicates the onset of the stimulus. * Column 3 is empty (no information) * Column 4 is the oxyhemoglobin concentration of ch1. | stated |
+| Path length | sd_distance_mm=27.5 (head circ. <56.5 cm) or 30 (>56.5 cm); dpf=None | https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048) | The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm. | paper |
+
+- Flag: Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Hemoglobin values are in mM.cm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.cm. To get a concentration change, divide by the path length (source-detector distance x DPF): Release README (a release file (.md):) "csv files containing oxyhemoglobin, deoxyhemoglobin, and total concentration for each channel"; Column 4/5/6 = oxy/deoxy/total of ch1, 134 channels (Hirsch-lab Shimadzu text export, same format as dryad 2ngf1vj10/dz08kps16). Row t=0.123 of data/fnirs_FEP_15_Direct_Negative_run2.csv: -4.7784 + 3.0852 = -1.6932 = total (vendor triplet not rescaled). Loadcheck (R6/loadcheck/dryad_10_5061_dryad_gxd2547xn.json) median |x| hbo 0.0251, hbr 0.0253 = Shimadzu mM cm scale; a few channels reach |x|~5 (saturated/poor-contact channels, not a scale change). Noah 2015 labels the unit "μM cm", but its coefficients equal the pseudo-inverse of the Prahl (omlc.org) decadic extinction coefficients in mM^-1 cm^-1 (computed -1.41/0.66/1.49 and 1.82/-0.28/-1.09 vs Shimadzu -1.49/0.60/1.48 and 1.85/-0.24/-1.09; R6/facts/fu1/coef_check.txt), i.e. the output is mM*cm per absorbance unit; μM*cm would need x1000. The brochure axis "mM cm" decides; Noah's label is treated as a typo. Paper: "The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation." (no unit given)..
+- Sampling frequency (Hz): csv time column steps 0.123 s; loadcheck sfreq 8.1318.
+
+## Known issues
+
+- HbT is kept in a second SNIRF data block (/nirs/data2); MNE-Python reads HbO/HbR only.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 2599 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events are the non-zero codes of the trigger column (README: 'The main ones relevant to the data set are those with a trigger value >0 and < 3000, which indicates the onset of the stimulus'). Observed codes: 1088 (six per run, in pairs about 9 s apart), 2 (first row, t = 0) and 1090 (one run). The release does not define the individual codes or whether the second mark of a pair ends a block; durations are n/a.
+
+## Known gaps
+
+- README: only trigger values >0 and <3000 are stimulus onsets; every non-zero trigger code is written as an event with its code as trial_type.
+- first row (time 0) holds a trigger code and mostly zero Hb values, kept as exported.
+- channel positions are in fnirs_<class>_<id>_xyz.csv (MNI), not converted; openface and EEG csv files are excluded.
+- README says Condition 4 is 'Diverted Gaze and Positive Movie' in one list and 'DIVERT + NEGATIVE' in another; task label is taken from the file name (Divert_Negative).
+- subject label keeps the TD/FEP group (TD_nn, FEP_nn).
+- some channels are NaN for the whole recording in the source (e.g. channel 131 in sub-FEP01 DirectNegative run-1), kept as exported.
+- HbT channels are in a second SNIRF data block (/nirs/data2, same time vector); readers that load only /nirs/data1 (MNE-Python) see HbO/HbR only. channels.tsv lists all channels (HbT as MISC).
+
