@@ -1,0 +1,312 @@
+{
+ "id": "dryad_10_5061_dryad_gxd2547xn",
+ "qc_version": "qc-1",
+ "n_recordings": 373,
+ "n_read": 373,
+ "channels_per_recording": {
+  "268": 373
+ },
+ "n_subjects": 47,
+ "recordings_per_subject": {
+  "6": 1,
+  "7": 1,
+  "8": 45
+ },
+ "channels_per_subject_max": {
+  "268": 47
+ },
+ "sources_used": {
+  "134": 373
+ },
+ "detectors_used": {
+  "134": 373
+ },
+ "sd_pairs": {
+  "134": 373
+ },
+ "wavelengths": {
+  "780,805,830": 373
+ },
+ "channel_types_total": {
+  "hbo": 49982,
+  "hbr": 49982
+ },
+ "channel_type_sets": {
+  "hbo:134,hbr:134": 373
+ },
+ "short_pairs": {
+  "0": 373
+ },
+ "short_how": {
+  "3D distance < 15 mm": 373
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-FEP04/nirs/sub-FEP04_task-DivertNegative_run-1_nirs.snirf",
+   "subject": "FEP04",
+   "why": [
+    "low cardiac power (z=-4.92)"
+   ]
+  },
+  {
+   "file": "sub-FEP08/nirs/sub-FEP08_task-DirectPositive_run-1_nirs.snirf",
+   "subject": "FEP08",
+   "why": [
+    "low cardiac power (z=-4.21)"
+   ]
+  },
+  {
+   "file": "sub-FEP08/nirs/sub-FEP08_task-DivertNegative_run-2_nirs.snirf",
+   "subject": "FEP08",
+   "why": [
+    "low cardiac power (z=-8.54)"
+   ]
+  },
+  {
+   "file": "sub-FEP08/nirs/sub-FEP08_task-DivertPositive_run-1_nirs.snirf",
+   "subject": "FEP08",
+   "why": [
+    "low cardiac power (z=-5.63)"
+   ]
+  },
+  {
+   "file": "sub-FEP13/nirs/sub-FEP13_task-DirectNegative_run-2_nirs.snirf",
+   "subject": "FEP13",
+   "why": [
+    "low cardiac power (z=-4.38)"
+   ]
+  },
+  {
+   "file": "sub-FEP15/nirs/sub-FEP15_task-DivertPositive_run-1_nirs.snirf",
+   "subject": "FEP15",
+   "why": [
+    "low cardiac power (z=-6.94)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DirectNegative_run-1_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-6.61)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DirectNegative_run-2_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-7.15)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DirectPositive_run-1_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-6.43)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DirectPositive_run-2_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-5.27)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DivertNegative_run-1_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-6.97)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DivertNegative_run-2_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-6.58)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DivertPositive_run-1_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-7.16)"
+   ]
+  },
+  {
+   "file": "sub-FEP17/nirs/sub-FEP17_task-DivertPositive_run-2_nirs.snirf",
+   "subject": "FEP17",
+   "why": [
+    "low cardiac power (z=-6.29)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DirectNegative_run-1_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-5.01)",
+    "signal SD outlier (z=5.62)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DirectNegative_run-2_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-4.37)",
+    "signal SD outlier (z=5.53)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DirectPositive_run-1_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-3.58)",
+    "signal SD outlier (z=5.61)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DirectPositive_run-2_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-3.84)",
+    "signal SD outlier (z=5.62)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DivertNegative_run-1_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-3.9)",
+    "signal SD outlier (z=5.7)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DivertNegative_run-2_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-3.92)",
+    "signal SD outlier (z=5.53)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DivertPositive_run-1_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "low cardiac power (z=-4.67)",
+    "signal SD outlier (z=5.66)"
+   ]
+  },
+  {
+   "file": "sub-FEP21/nirs/sub-FEP21_task-DivertPositive_run-2_nirs.snirf",
+   "subject": "FEP21",
+   "why": [
+    "signal SD outlier (z=5.5)"
+   ]
+  },
+  {
+   "file": "sub-TD18/nirs/sub-TD18_task-DirectNegative_run-1_nirs.snirf",
+   "subject": "TD18",
+   "why": [
+    "signal SD outlier (z=4.99)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DirectNegative_run-1_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-8.71)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DirectNegative_run-2_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-7.16)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DirectPositive_run-1_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-9.5)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DirectPositive_run-2_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-6.23)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DivertNegative_run-1_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-7.44)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DivertNegative_run-2_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-9.17)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DivertPositive_run-1_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-5.91)"
+   ]
+  },
+  {
+   "file": "sub-TD19/nirs/sub-TD19_task-DivertPositive_run-2_nirs.snirf",
+   "subject": "TD19",
+   "why": [
+    "low cardiac power (z=-7.17)"
+   ]
+  },
+  {
+   "file": "sub-TD21/nirs/sub-TD21_task-DirectPositive_run-1_nirs.snirf",
+   "subject": "TD21",
+   "why": [
+    "low cardiac power (z=-4.7)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 32,
+ "outlier_subjects": [
+  {
+   "subject": "FEP17",
+   "z_sci": null,
+   "z_cardiac": -7.22
+  },
+  {
+   "subject": "FEP21",
+   "z_sci": null,
+   "z_cardiac": -4.31
+  },
+  {
+   "subject": "TD19",
+   "z_sci": null,
+   "z_cardiac": -7.98
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 99964,
+  "pct_channels_flat_gt50": 0.041,
+  "pct_channels_nan_gt50": 0.07,
+  "pct_channels_saturated_gt5": 0.077,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.219783,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

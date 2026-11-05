@@ -1,0 +1,46 @@
+{
+ "id": "dryad_10_5061_dryad_gxd2547xn",
+ "cid": "dryad:10.5061/dryad.gxd2547xn",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 8257,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 7833,
+   "warning:JSON_KEY_RECOMMENDED": 424
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 373,
+  "ok": 373,
+  "data_exact": 373,
+  "n_times_ok": 373,
+  "time_equal": 373,
+  "mne_ok": 373
+ },
+ "events": {
+  "expected": 2599,
+  "tsv": 2599,
+  "src_stim_rows": 2599,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 1596,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 1596,
+ "bytes": 1594594142,
+ "subjects": 47,
+ "hours": 11.937,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

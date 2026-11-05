@@ -84,3 +84,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - some channels are NaN for the whole recording in the source (e.g. channel 131 in sub-FEP01 DirectNegative run-1), kept as exported.
 - HbT channels are in a second SNIRF data block (/nirs/data2, same time vector); readers that load only /nirs/data1 (MNE-Python) see HbO/HbR only. channels.tsv lists all channels (HbT as MISC).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dryad_10.5061_dryad.gxd2547xn/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 274 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 294 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 261 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 32 outlier recordings.
+- sourcedata/paper/10.3389_fpsyt.2025.1518762.pdf: open-access PDF of the paper (CC-BY).
