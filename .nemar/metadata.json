@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine",
+          "identifier": "https://ror.org/03pnmqc26",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sing, Rahul": {},
+    "Zhang, Yanlei": {},
+    "Bhaskar, Dhananjay": {},
+    "Srihari, Vinod": {},
+    "Tek, Cenk": {},
+    "Zhang, Xian": {},
+    "Noah, J. Adam": {},
+    "Krishnaswamy, Smita": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.gxd2547xn",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyt.2025.1518762",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000885",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000885",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS during live face processing in first-episode psychosis (Singh et al. 2025)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.47 GB (373 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis while they viewed live faces. The recordings were collected with a Shimadzu LABNIRS system across four task conditions (direct and divert gaze, positive and negative). They support multimodal representation learning and classification of first-episode psychosis. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
+  "methods_description": "Data were acquired with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm) and 134 channels. Hemoglobin concentration changes (oxy, deoxy, total) were exported as tables and converted to SNIRF 1.1 without filtering or resampling. Stimulus onsets were taken from the trigger column.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "first-episode psychosis"
+    },
+    {
+      "term": "face processing"
+    },
+    {
+      "term": "Schizophrenia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "live face viewing"
+    }
+  ],
+  "source_hash": "eee3607bba31356b5f07138384b0f8780f10de2084fefb76eaa622e54f287217"
+}
