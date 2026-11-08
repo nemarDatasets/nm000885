@@ -33,5 +33,9 @@
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyt.2025.1518762)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyt.2025.1518762).",
+  "EthicsApprovals": [
+    "approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program.",
+    "in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients)"
+  ]
 }

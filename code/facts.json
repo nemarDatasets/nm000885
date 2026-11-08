@@ -44,6 +44,132 @@
       "confidence": "paper",
       "source": "https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)",
       "quote": "The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm."
+    },
+    "device.make": {
+      "value": "Shimadzu",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.model": {
+      "value": "LABNIRS",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        780,
+        805,
+        830
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.sampling_rate_hz": {
+      "value": 8.13,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_sources": {
+      "value": 40,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "Forty emitters and forty detectors (80 optodes total) were placed in the cap in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
+      "note": "paper/report match verdict disagree: the deposited data show 134; the data were kept"
+    },
+    "placement.n_detectors": {
+      "value": 40,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "Forty emitters and forty detectors (80 optodes total) were placed in the cap in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
+      "note": "paper/report match verdict disagree: the deposited data show 134; the data were kept"
+    },
+    "placement.n_channels": {
+      "value": 134,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "Forty emitters and forty detectors (80 optodes total) were placed in the cap in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.sd_distance_mm": {
+      "value": [
+        27.5,
+        30
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.holder": {
+      "value": "custom caps with interspersed optode and EEG electrode holders",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Custom-made caps with interspersed optode and electrode holders were used to acquire concurrent fNIRS and EEG signals",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "frontal lobe",
+        "parietal lobe",
+        "temporal lobe",
+        "occipital lobe"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 33,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2 ± 4.1 years) and 19 typical controls",
+      "note": "paper/report match verdict disagree: the deposited data show 47; the data were kept (14 first-episode psychosis patients + 19 typical controls in the paper; the release has 47 subjects)"
+    },
+    "participants.age_mean": {
+      "value": {
+        "FEP": 24.2,
+        "controls": 25.1
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2 ± 4.1 years) and 19 typical controls (8 females, 8 males and 3 identi",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (controls 25.1 +/- 9.0 years (same sentence))"
+    },
+    "participants.age_sd": {
+      "value": {
+        "FEP": 4.1,
+        "controls": 9.0
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "mean age: 24.2 ± 4.1 years",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (controls SD 9.0 (same sentence))"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "mean age: 24.2 ± 4.1 years",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": [
+        "adults",
+        "patients: first-episode psychosis"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyt.2025.1518762, page 2, paragraph 12 (paper/report match 2026-11-08)",
+      "quote": "in both typically developing (TD) and FEP participants",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

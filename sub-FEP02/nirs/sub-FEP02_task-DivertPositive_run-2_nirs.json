@@ -54,5 +54,8 @@
       "Source": "https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048)",
       "Quote": "The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm."
     }
-  }
+  },
+  "Manufacturer": "Shimadzu",
+  "ManufacturersModelName": "LABNIRS",
+  "CapManufacturersModelName": "custom"
 }
