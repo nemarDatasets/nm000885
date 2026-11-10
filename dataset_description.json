@@ -37,5 +37,12 @@
   "EthicsApprovals": [
     "approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program.",
     "in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients)"
+  ],
+  "Funding": [
+    "National Institute of General Medical Sciences, R01GM135929",
+    "National Institute of General Medical Sciences, R01GM130847",
+    "National Institute of Mental Health, R01MH111629",
+    "National Institute of Mental Health, R01MH107573",
+    "National Institute of Mental Health, R01 MH119430"
   ]
 }
