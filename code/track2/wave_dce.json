@@ -1,0 +1,74 @@
+{
+ "base": "4eb817406a432a39f0d3ac606dcc47c1a01cf91b",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "4eb817406a432a39f0d3ac606dcc47c1a01cf91b",
+   "json_sha256": "d3851c2cb842889bb87856d6154d1c9cc8c4436e89683382708865d9aac4c871",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000885.json",
+   "ready_sha256": "37a2d22d0f56a4f03ebce435e721ffd4f68b35d8186e6f12afd8de3624bf0d57"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 12,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "1088",
+     "quote": "The main ones relevant to the data set are those with a trigger value >0 and < 3000, which indicates the onset of the stimulus.",
+     "source": "sourcedata/dryad_10.5061_dryad.gxd2547xn/README.md"
+    },
+    {
+     "code": "1090",
+     "quote": "The main ones relevant to the data set are those with a trigger value >0 and < 3000, which indicates the onset of the stimulus.",
+     "source": "sourcedata/dryad_10.5061_dryad.gxd2547xn/README.md"
+    },
+    {
+     "code": "2",
+     "quote": "The main ones relevant to the data set are those with a trigger value >0 and < 3000, which indicates the onset of the stimulus.",
+     "source": "sourcedata/dryad_10.5061_dryad.gxd2547xn/README.md"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-DirectNegative_events.json",
+    "task-DirectPositive_events.json",
+    "task-DivertNegative_events.json",
+    "task-DivertPositive_events.json"
+   ],
+   "n_levels": 3,
+   "payload_base": "4eb817406a432a39f0d3ac606dcc47c1a01cf91b",
+   "per_file": [
+    {
+     "codes_added": 3,
+     "file": "task-DirectNegative_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 3,
+     "file": "task-DirectPositive_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 3,
+     "file": "task-DivertNegative_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 3,
+     "file": "task-DivertPositive_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": []
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}

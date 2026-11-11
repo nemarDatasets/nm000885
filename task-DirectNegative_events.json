@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "2": "stimulus onset (trigger value 1-2999)",
+      "1088": "stimulus onset (trigger value 1-2999)",
+      "1090": "stimulus onset (trigger value 1-2999)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
