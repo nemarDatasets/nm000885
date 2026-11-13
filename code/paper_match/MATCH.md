@@ -2,7 +2,7 @@
 
 - Paper: Rahul Singh (first author) (2025). Deep multimodal representations and classification of first-episode psychosis via live face processing. Frontiers in Psychiatry. https://doi.org/10.3389/fpsyt.2025.1518762
 - Association: confirmed (data statement: raw data at Dryad doi 10.5061/dryad.gxd2547xn / deposit ReferencesAndLinks https://doi.org/10.5061/dryad.gxd2547xn and doi 10.3389/fpsyt.2025.15 [...]; N: 14 FEP patients + 19 typical controls analysed / deposit 47 sub-* folders, 373 recordings (release README: TD 01-31, FEP 01-21, gaps = discarded for motion); task: live face gaze (direct / diverted) with positive / negative movie clips / deposit TaskName DirectPositive, DivertNegative, DivertPositive, DirectNegative; device: Shimadzu LABNIRS, 8.13 Hz, 780/805/830 nm, 40 emitters + 40 detectors, 134 channels / deposit 8.13008 Hz table export, 134 channels per file; authors: Singh R, ..., Hirsch J, Krishnaswamy S (Yale) / deposit Authors: Hirsch, Joy; Sing, Rahul; Zhang, Yanlei; Bhaskar, Dhananjay; Srihari, Vinod; Tek, Cenk [...]).
-- Match made by the facts lane against commit 1d43874a9b192ccdf6e6e4289231350d326b8235; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 1d43874a9b19 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
