@@ -1,3 +1,6 @@
+1.0.7
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.6
   - Name changed to "fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025)" (was "fNIRS during live face processing in first-episode psychosis (Singh et al. 2025)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
