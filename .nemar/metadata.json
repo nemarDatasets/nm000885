@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from first-episode psychosis (FEP) patients and typically developed controls during live face gaze with emotional clips. Four task conditions (direct and divert gaze, positive and negative emotion) were recorded with a Shimadzu LABNIRS system. It was used to test deep multimodal representations for classifying first-episode psychosis, and is provided here in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm) and 134 channels. Participants viewed live faces during four task conditions: DirectNegative, DirectPositive, DivertNegative and DivertPositive. Hemoglobin concentration tables (HbO, HbR, HbT) were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed controls and individuals with first-episode psychosis (FEP) during live face gaze while viewing emotional clips. It was collected to test whether multimodal neural representations of live face processing can support classification of early psychosis. The BIDS-NIRS (SNIRF) conversion includes 373 recordings from 47 subjects across four task conditions (direct and divert gaze, positive and negative emotion).",
+  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS system at about 8.13 Hz using 780, 805 and 830 nm wavelengths. Participants engaged in live face gaze tasks with emotional clips under direct or divert gaze and positive or negative emotion conditions. Hemoglobin concentration changes (oxy, deoxy, total) were exported as tables and converted to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,21 +34,23 @@
       "term": "first-episode psychosis"
     },
     {
+      "term": "face processing"
+    },
+    {
+      "term": "live face gaze"
+    },
+    {
       "term": "Schizophrenia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "face processing"
-    },
-    {
-      "term": "live gaze"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "emotion"
-    },
-    {
-      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -75,9 +77,6 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institute of Mental Health, R01 MH119430"
-    },
-    {
       "funder_name": "National Institute of General Medical Sciences",
       "award_number": "R01GM135929"
     },
@@ -95,7 +94,7 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
-      "award_number": "R01MH119430"
+      "award_number": "R01 MH119430"
     }
   ],
   "resource_type_general": "Dataset",
@@ -118,5 +117,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "bd216f199663649fbb646f9b62a568942843d1c4d7dab14a46fd53390876ea7f"
+  "source_hash": "e3a5ff7c1b8cc71dfcf6e2eeb4b84470397a383323faf316abb29546bc8d27e0"
 }
