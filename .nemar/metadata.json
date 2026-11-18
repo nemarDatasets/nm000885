@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings, converted to BIDS-NIRS, from first-episode psychosis (FEP) patients and typically developed controls during live face-gaze viewing with emotional clips. The recordings were collected with a Shimadzu LABNIRS system and cover four task conditions (direct and divert gaze, positive and negative emotion). They support multimodal representation learning and classification of first-episode psychosis.",
-  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS system at about 8.13 Hz using wavelengths of 780, 805 and 830 nm. Participants viewed live faces under direct or divert gaze with positive or negative emotional clips. Hemoglobin concentration tables (HbO, HbR, HbT) were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from first-episode psychosis (FEP) patients and typically developed controls during live face gaze with emotional clips. Four task conditions (direct and divert gaze, positive and negative emotion) were recorded with a Shimadzu LABNIRS system. It was used to test deep multimodal representations for classifying first-episode psychosis, and is provided here in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm) and 134 channels. Participants viewed live faces during four task conditions: DirectNegative, DirectPositive, DivertNegative and DivertPositive. Hemoglobin concentration tables (HbO, HbR, HbT) were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "face processing"
     },
     {
-      "term": "eye gaze"
+      "term": "live gaze"
     },
     {
       "term": "emotion"
@@ -75,6 +75,9 @@
   ],
   "funding_references": [
     {
+      "funder_name": "National Institute of Mental Health, R01 MH119430"
+    },
+    {
       "funder_name": "National Institute of General Medical Sciences",
       "award_number": "R01GM135929"
     },
@@ -92,7 +95,7 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
-      "award_number": "R01 MH119430"
+      "award_number": "R01MH119430"
     }
   ],
   "resource_type_general": "Dataset",
@@ -115,5 +118,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "088bd0b91049d1d9eca77c90541a0d220150db1479e3bf8850efbfeb2893f99a"
+  "source_hash": "bd216f199663649fbb646f9b62a568942843d1c4d7dab14a46fd53390876ea7f"
 }
