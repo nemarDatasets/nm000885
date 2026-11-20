@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025)",
+  "Name": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
