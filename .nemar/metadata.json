@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis (FEP) during live face processing. Four task conditions (direct and divert gaze, positive and negative) were recorded with a Shimadzu LABNIRS system. The data were used to build deep multimodal representations and classifiers of first-episode psychosis, and are provided here converted to BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling rate of about 8.13 Hz using three wavelengths (780, 805, 830 nm). Participants performed live face-processing tasks with direct or divert gaze and positive or negative conditions. Hemoglobin concentration signals (HbO, HbR, HbT) were exported as tables and converted to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis (FEP) during live face processing. The recordings are oxygenated and deoxygenated haemoglobin concentration changes acquired with a Shimadzu LABNIRS system and converted to BIDS-NIRS (SNIRF). Four task conditions (direct/divert gaze with positive/negative emotion) were used. The data support deep multimodal representation learning and classification of first-episode psychosis.",
+  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm). Light absorption was converted to oxy- and deoxyhaemoglobin concentration changes with the Beer-Lambert equation. The release was converted to SNIRF with values left unchanged.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Hirsch, Joy": {
       "orcid": "0000-0002-1418-6489",
@@ -42,10 +42,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "deep learning"
+      "term": "hemoglobin"
     },
     {
-      "term": "classification"
+      "term": "deep learning"
     }
   ],
   "related_identifiers": [
@@ -116,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "151356fb33bc8220f612178a2b06ea580929fd4fb84bc426ad4936182b90a7a7"
+  "source_hash": "e12421919022923345f98d50538a3022d8614104c184a28ec3b50aee58ab879c"
 }
