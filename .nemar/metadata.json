@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis (FEP) during live face processing. The recordings are oxygenated and deoxygenated haemoglobin concentration changes acquired with a Shimadzu LABNIRS system and converted to BIDS-NIRS (SNIRF). Four task conditions (direct/divert gaze with positive/negative emotion) were used. The data support deep multimodal representation learning and classification of first-episode psychosis.",
-  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm). Light absorption was converted to oxy- and deoxyhaemoglobin concentration changes with the Beer-Lambert equation. The release was converted to SNIRF with values left unchanged.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and first-episode psychosis (FEP) patients during live face-processing tasks. The data comprise oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF). The data support multimodal deep representation learning and classification of first-episode psychosis.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz, using three wavelengths (780, 805, 830 nm) and 134 channels. Participants performed live face-processing tasks (DirectPositive, DirectNegative, DivertPositive, DivertNegative). Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -46,6 +46,9 @@
     },
     {
       "term": "deep learning"
+    },
+    {
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -116,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e12421919022923345f98d50538a3022d8614104c184a28ec3b50aee58ab879c"
+  "source_hash": "9c5c404ad796448854a960d5e361ed7c9fa8f016b90366444d67bc366f620822"
 }
