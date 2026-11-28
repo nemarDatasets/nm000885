@@ -1,7 +1,7 @@
 {
   "Name": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
     "Hirsch, Joy",
@@ -20,6 +20,10 @@
     "https://doi.org/10.3389/fpsyt.2025.1518762"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fpsyt.2025.1518762.txt) says: \"The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "a592a70c51",
@@ -45,5 +49,5 @@
     "National Institute of Mental Health, R01MH107573",
     "National Institute of Mental Health, R01 MH119430"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
