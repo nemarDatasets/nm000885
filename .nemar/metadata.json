@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and first-episode psychosis (FEP) patients during live face-processing tasks. The data comprise oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF). The data support multimodal deep representation learning and classification of first-episode psychosis.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz, using three wavelengths (780, 805, 830 nm) and 134 channels. Participants performed live face-processing tasks (DirectPositive, DirectNegative, DivertPositive, DivertNegative). Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis (FEP) during live face processing. Oxygenated and deoxygenated haemoglobin concentration changes were recorded with a Shimadzu LABNIRS system across four task conditions (direct and divert gaze, positive and negative expressions). The data were released to support deep multimodal representation learning and classification of first-episode psychosis, and are converted here to BIDS-NIRS (SNIRF).",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm). Optode distance was 2.75 or 3 cm depending on head circumference. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. Participants viewed live faces in four task conditions.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,13 +42,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "deep learning"
-    },
-    {
-      "term": "classification"
+      "term": "machine learning classification"
     }
   ],
   "related_identifiers": [
@@ -119,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9c5c404ad796448854a960d5e361ed7c9fa8f016b90366444d67bc366f620822"
+  "source_hash": "b4bd13fbd9b890e1a957a07a3b1089f938b3aeec45225f53a8974d484f4c5bd5"
 }
