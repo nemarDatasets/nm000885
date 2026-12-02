@@ -1,6 +1,6 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR release
 
-## dryad_10.5061_dryad.gxd2547xn/: the original release, exactly as downloaded
+## dryad_10.5061_dryad.gxd2547xn/: selected provenance and metadata files from the source release
 
 - Source: dryad dryad:10.5061/dryad.gxd2547xn, DOI https://doi.org/10.5061/dryad.gxd2547xn, URL https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn
 - Title (repository metadata): Deep multimodal representations and classification of first-episode psychosis via live face processing
@@ -21,3 +21,6 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.3389_fpsyt.2025.1518762.pdf: Deep multimodal representations and classification of first-episode psychosis via live face processing (https://doi.org/10.3389/fpsyt.2025.1518762), publishedVersion (PMC), licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+## Omitted source files (2026-12-02)
+
+- Omitted data.tar.gz (which contains EEG and OpenFace files excluded from this fNIRS-only NEMAR release). The full multimodal source archive remains available at Dryad (https://doi.org/10.5061/dryad.gxd2547xn).

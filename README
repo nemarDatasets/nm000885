@@ -28,7 +28,7 @@ Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program.; in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients).
 
 
@@ -37,6 +37,8 @@ Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek
 - 47 participant(s); 373 SNIRF recording(s); task(s): DirectNegative, DirectPositive, DivertNegative, DivertPositive; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
+
+- Scope: fNIRS-only NEMAR release. EEG and OpenFace files from the upstream Dryad bundle (data.tar.gz) are omitted from both the BIDS conversion and this repository; they remain available at https://doi.org/10.5061/dryad.gxd2547xn.
 
 - Recordings converted: 373 of 373 selected (table files in the release); subjects: 47; total duration: 11.937 h.
 - fNIRS recording files found by the census, by format: {'table': 373}. Only the table files were converted.
@@ -105,7 +107,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/dryad_10.5061_dryad.gxd2547xn/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/dryad_10.5061_dryad.gxd2547xn/: provenance, README, and manifest files from the source release (data.tar.gz containing excluded EEG and OpenFace modalities has been omitted from this fNIRS-only release; full archive remains at https://doi.org/10.5061/dryad.gxd2547xn) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 274 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 294 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 261 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 32 outlier recordings.

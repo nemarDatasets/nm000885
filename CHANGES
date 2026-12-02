@@ -1,3 +1,7 @@
+1.0.15 2026-12-02
+  - Omitted sourcedata/dryad_10.5061_dryad.gxd2547xn/data.tar.gz so this repository is strictly an fNIRS-only release matching the README (EEG and OpenFace files excluded from both conversion and repository).
+  - Removed stale no-licence and private-copy boilerplate and updated sourcedata/README and EXCLUDED.tsv.
+
 1.0.14 2026-12-02
   - Enrichment: Name 'Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
