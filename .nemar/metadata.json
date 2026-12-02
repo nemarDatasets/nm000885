@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis (FEP) during live face processing. Oxygenated and deoxygenated haemoglobin concentration changes were recorded with a Shimadzu LABNIRS system across four task conditions (direct and divert gaze, positive and negative expressions). The data were released to support deep multimodal representation learning and classification of first-episode psychosis, and are converted here to BIDS-NIRS (SNIRF).",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805, 830 nm). Optode distance was 2.75 or 3 cm depending on head circumference. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. Participants viewed live faces in four task conditions.",
+  "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis (FEP) during live face processing. Four task conditions (direct and divert gaze, positive and negative expression) were recorded with a Shimadzu LABNIRS system. The data are released as oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF). They support multimodal deep-learning representation and classification of psychosis.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805 and 830 nm). Light absorption was converted to oxy- and deoxyhaemoglobin concentration changes using the Beer-Lambert equation. Participants viewed a live face under direct or divert gaze with positive or negative expressions.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,7 +47,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "machine learning classification"
+      "term": "deep learning"
     }
   ],
   "related_identifiers": [
@@ -103,14 +103,12 @@
     "nirs"
   ],
   "sizes": [
-    "3.62 GB (376 files)"
+    "5.09 GB (748 files)"
   ],
   "formats": [
     ".gz",
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -118,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b4bd13fbd9b890e1a957a07a3b1089f938b3aeec45225f53a8974d484f4c5bd5"
+  "source_hash": "c1e74c798039766b8ce2e19f6d0d0b5d14f5b1cbd0018f58bb92f6568f30fa21"
 }
