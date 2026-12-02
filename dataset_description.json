@@ -1,5 +1,5 @@
 {
-  "Name": "Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)",
+  "Name": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -33,7 +33,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5061/dryad.gxd2547xn",
+      "DOI": "10.5061/dryad.gxd2547xn",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn"
     }
   ],
@@ -49,5 +49,5 @@
     "National Institute of Mental Health, R01MH107573",
     "National Institute of Mental Health, R01 MH119430"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
