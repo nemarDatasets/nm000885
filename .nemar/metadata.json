@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis (FEP) during live face processing. Four task conditions (direct and divert gaze, positive and negative expression) were recorded with a Shimadzu LABNIRS system. The data are released as oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF). They support multimodal deep-learning representation and classification of psychosis.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz using three wavelengths (780, 805 and 830 nm). Light absorption was converted to oxy- and deoxyhaemoglobin concentration changes using the Beer-Lambert equation. Participants viewed a live face under direct or divert gaze with positive or negative expressions.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis during live face processing. Oxygenated and deoxygenated haemoglobin concentration changes were recorded with a Shimadzu LABNIRS system across four tasks (direct and divert gaze, positive and negative expressions). The data support deep multimodal representation learning and classification of first-episode psychosis. This is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling interval of 123 ms (8.13 Hz) with wavelengths of 780, 805 and 830 nm. Light absorption was converted to oxyHb and deoxyHb concentration changes using the Beer-Lambert equation. Participants viewed live faces in four task conditions: DirectPositive, DirectNegative, DivertPositive and DivertNegative.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,6 +48,9 @@
     },
     {
       "term": "deep learning"
+    },
+    {
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -106,7 +109,6 @@
     "5.09 GB (748 files)"
   ],
   "formats": [
-    ".gz",
     ".json",
     ".md",
     ".py",
@@ -116,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c1e74c798039766b8ce2e19f6d0d0b5d14f5b1cbd0018f58bb92f6568f30fa21"
+  "source_hash": "31750fbf9cbb9fef8627341b6131b4a9ff8e92197168a96a7198d4aa7ff0c89a"
 }
