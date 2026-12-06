@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis during live face processing. Oxygenated and deoxygenated haemoglobin concentration changes were recorded with a Shimadzu LABNIRS system across four tasks (direct and divert gaze, positive and negative expressions). The data support deep multimodal representation learning and classification of first-episode psychosis. This is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling interval of 123 ms (8.13 Hz) with wavelengths of 780, 805 and 830 nm. Light absorption was converted to oxyHb and deoxyHb concentration changes using the Beer-Lambert equation. Participants viewed live faces in four task conditions: DirectPositive, DirectNegative, DivertPositive and DivertNegative.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis during live face processing. Recordings were made with a Shimadzu LABNIRS system across direct/divert gaze and positive/negative conditions. The released oxygenated and deoxygenated haemoglobin concentration changes are converted unchanged to BIDS-NIRS (SNIRF) and were used for deep multimodal representation learning and classification of psychosis.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at 8.13 Hz (123 ms sampling), using wavelengths of 780, 805 and 830 nm. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. Participants performed four live face-processing tasks: DirectPositive, DirectNegative, DivertPositive and DivertNegative.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,9 +48,6 @@
     },
     {
       "term": "deep learning"
-    },
-    {
-      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -118,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "31750fbf9cbb9fef8627341b6131b4a9ff8e92197168a96a7198d4aa7ff0c89a"
+  "source_hash": "c1c91d7bf20da56537c79bd5e22c5b100de12ea06f4b80c29841f672744f2552"
 }
