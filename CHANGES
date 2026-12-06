@@ -1,3 +1,9 @@
+1.0.16 2026-12-06
+  - removed 2 redundant original source file(s) (2 x .json) from the release tree.
+  - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 2 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-12-02
   - Omitted sourcedata/dryad_10.5061_dryad.gxd2547xn/data.tar.gz so this repository is strictly an fNIRS-only release matching the README (EEG and OpenFace files excluded from both conversion and repository).
   - Removed stale no-licence and private-copy boilerplate and updated sourcedata/README and EXCLUDED.tsv.
@@ -33,7 +39,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.6
-  - Name changed to "fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025)" (was "fNIRS during live face processing in first-episode psychosis (Singh et al. 2025)")
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
