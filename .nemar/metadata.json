@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis during live face processing. Recordings were made with a Shimadzu LABNIRS system across direct/divert gaze and positive/negative conditions. The released oxygenated and deoxygenated haemoglobin concentration changes are converted unchanged to BIDS-NIRS (SNIRF) and were used for deep multimodal representation learning and classification of psychosis.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at 8.13 Hz (123 ms sampling), using wavelengths of 780, 805 and 830 nm. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. Participants performed four live face-processing tasks: DirectPositive, DirectNegative, DivertPositive and DivertNegative.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing controls and patients with first-episode psychosis (FEP) during live face processing. Four tasks (direct and divert gaze with positive and negative conditions) were recorded with a Shimadzu LABNIRS system, and the release holds oxygenated and deoxygenated haemoglobin concentration changes. It supports multimodal representation learning and classification of early psychosis. This is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz (123 ms sampling) using wavelengths of 780, 805 and 830 nm. Absorbance changes were converted to oxy- and deoxyhaemoglobin concentrations with the Beer-Lambert equation. Participants viewed a live face under direct and divert gaze conditions with positive and negative emotional content.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,12 +42,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin"
     },
     {
-      "term": "deep learning"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -115,5 +113,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c1c91d7bf20da56537c79bd5e22c5b100de12ea06f4b80c29841f672744f2552"
+  "source_hash": "ee16cf9a17cb8140fc40a89eaea59ea22bb6c7287f2d53f5bd985af2494d99e0"
 }
