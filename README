@@ -13,7 +13,7 @@ Schizophrenia is a severe psychiatric disorder associated with a wide range of c
 
 ## Citation and contact
 
-Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek, Cenk, Zhang, Xian, Noah, J. Adam, Krishnaswamy, Smita. "Deep multimodal representations and classification of first-episode psychosis via live face processing". https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn. This deposit is a signal-identical BIDS conversion of that release.
+Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek, Cenk, Zhang, Xian, Noah, J. Adam, Krishnaswamy, Smita. "Deep multimodal representations and classification of first-episode psychosis via live face processing". https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -34,7 +34,7 @@ Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek
 
 ## At a glance
 
-- 47 participant(s); 373 SNIRF recording(s); task(s): DirectNegative, DirectPositive, DivertNegative, DivertPositive; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is signal-identical; details in Conversion below).
+- 47 participant(s); 373 SNIRF recording(s); task(s): DirectNegative, DirectPositive, DivertNegative, DivertPositive; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 

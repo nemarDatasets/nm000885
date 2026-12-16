@@ -34,7 +34,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5061/dryad.gxd2547xn",
-      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn"
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyt.2025.1518762).",
