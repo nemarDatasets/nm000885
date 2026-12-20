@@ -140,8 +140,7 @@ The original upstream files that the BIDS conversion was made from (2 x .json) a
 
 ## Directory layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC0-1.0 license text.
-- `sub-*/nirs/`: 47 participant folders holding 373 `*_nirs.snirf` recordings and BIDS sidecars.
-- `sourcedata/`: 8 provenance and manifest text files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/paper/`, and `sourcedata/dryad_10.5061_dryad.gxd2547xn/{README.md,MANIFEST.tsv,EXCLUDED.tsv}`); upstream `data.tar.gz` (EEG and OpenFace files) is omitted.
-- `code/`: BIDS conversion, processing, and quality-check scripts.
-- `derivatives/neuralreport/`: automated signal-quality summary.
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-DirectNegative_events.json`, `task-DirectPositive_events.json`, `task-DivertNegative_events.json`, `task-DivertPositive_events.json`: BIDS root metadata, task event sidecars, and official `CC0-1.0` license text.
+- `sub-FEP01/` .. `sub-FEP21/` (`18` FEP folders) and `sub-TD01/` .. `sub-TD31/` (`29` TD folders; `47` participant folders total, `sub-*/nirs/`): `373` `*_nirs.snirf` recordings (`402` channels at `8.13` Hz) and BIDS sidecars.
+- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `code/`: BIDS conversion and curation scripts.

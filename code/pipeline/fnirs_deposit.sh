@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
+# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (curator 4 Nov 21:33 UTC:
 # convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6/work/<ID>
 # (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/work/<ID>), no conversion step (the tree was converted,
 # gated and reviewed before; requires R6/work/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
@@ -57,7 +57,7 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (Bruno 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): NEMAR BIDS deposit (curator 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 [ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
@@ -71,8 +71,8 @@ source $H/laneM_env.sh >/dev/null 2>&1
 laneM_setup_home
 export PATH="<PATH_TO_DATA>"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only .../sdp190/bpinto: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); bpinto rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='<PATH_TO_DATA>';b=g+'/bpinto'
+# the pod mounts only .../sdp190/curator: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); curator rbytes = group rbytes
+quota_free(){ $PY -c "import os;g='<PATH_TO_DATA>';b=g+'/curator'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }
@@ -267,7 +267,7 @@ say "DEP_DONE $NM $HEAD"
 EV=$R6/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
-# enrich lane (Bruno 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
+# enrich lane (curator 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all enrich gates (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
 if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $R6/enrich/CURRENT_SNAP ]; then

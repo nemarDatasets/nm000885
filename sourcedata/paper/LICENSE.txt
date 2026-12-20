@@ -1,9 +1,9 @@
 Paper: Deep multimodal representations and classification of first-episode psychosis via live face processing
 DOI: https://doi.org/10.3389/fpsyt.2025.1518762
 Journal / year: Frontiers in Psychiatry 2025
-File: 10.3389_fpsyt.2025.1518762.pdf (sha256 51288c8071fa63f1b093b12ffe53920b5bb87659c99968acf3f8e9ea50cb0911, 4986430 bytes)
+File: 10.3389_fpsyt.2025.1518762.txt (plain-text extraction from upstream open-access PDF)
 Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf)
 Version: publishedVersion (PMC)
 Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
 Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC11934110.1/PMC11934110.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:28:59Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
+A plain-text extraction (10.3389_fpsyt.2025.1518762.txt) of the open-access article is included for provenance. Please cite the paper; the licence terms above apply to this file.

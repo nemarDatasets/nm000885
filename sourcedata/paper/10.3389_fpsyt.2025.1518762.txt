@@ -1,7 +1,7 @@
 # Plain text of the paper: Rahul Singh (first author) (2025). Deep multimodal representations and classification of first-episode psychosis via live face processing. Frontiers in Psychiatry. https://doi.org/10.3389/fpsyt.2025.1518762
 # Source of this copy: https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf (publishedVersion (PMC)), retrieved 2026-11-08T15:32:24Z; source sha256 51288c8071fa63f1b093b12ffe53920b5bb87659c99968acf3f8e9ea50cb0911.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text during BIDS curation (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 
