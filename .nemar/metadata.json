@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis during live face processing. It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system across four tasks (direct and divert gaze, positive and negative expressions). The data support deep multimodal representation learning and classification of first-episode psychosis. This is a BIDS-NIRS (SNIRF) conversion of the fNIRS portion of a public Dryad release.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling rate of about 8.13 Hz (123 ms) during live face-processing tasks. Light absorption was converted to oxy- and deoxyhaemoglobin concentration changes using the Beer-Lambert equation. The released values were converted unchanged to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis during live face processing. Recordings were made with a Shimadzu LABNIRS system across four tasks (direct and divert gaze with positive and negative expressions). The released data are oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) and used to build deep multimodal representations for classifying psychosis.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling rate of about 8.13 Hz (123 ms). Absorbed light was converted to oxy- and deoxyhaemoglobin concentrations with the Beer-Lambert equation. Participants performed live face-processing tasks (DirectNegative, DirectPositive, DivertNegative, DivertPositive). The 373 recordings cover 47 participants, and the conversion left the released values unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,9 +42,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin"
+    },
+    {
+      "term": "deep learning"
     },
     {
       "term": "classification"
@@ -74,9 +75,6 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institute of Mental Health, R01 MH119430"
-    },
-    {
       "funder_name": "National Institute of General Medical Sciences",
       "award_number": "R01GM135929"
     },
@@ -94,7 +92,7 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
-      "award_number": "R01MH119430"
+      "award_number": "R01 MH119430"
     }
   ],
   "resource_type_general": "Dataset",
@@ -116,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "659c5d06ec22ee73582cedb6910c228af97adf0f8d96d795d2bb35cab700dd3e"
+  "source_hash": "defc739c7e8fc2830d2d4d71ce16540bfc3cd9d6054ee5bce8d614056d1382f0"
 }
