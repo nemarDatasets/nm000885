@@ -1,3 +1,6 @@
+1.0.20	2026-12-20
+  - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
+
 1.0.19	2026-12-20
   - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and sourcedata/paper provenance notes, and dated historical CHANGES headers.
 
