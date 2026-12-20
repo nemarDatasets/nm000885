@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis (FEP) during live face processing. Recordings were made with a Shimadzu LABNIRS system and are released as oxygenated and deoxygenated hemoglobin concentration changes in four task conditions (direct/divert gaze with positive/negative emotion). The data support deep multimodal representation learning and classification of first-episode psychosis. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling interval of 123 ms (8.13 Hz) using wavelengths of 780, 805 and 830 nm. Light absorption was converted to oxygenated and deoxygenated hemoglobin concentration changes using the Beer-Lambert equation. Participants viewed live faces in direct and divert gaze conditions with positive and negative emotion. The conversion to SNIRF left the signal values unchanged.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis during live face processing. The data are oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system across four tasks (direct and divert gaze with positive and negative expressions). The recordings were collected to support deep multimodal representation learning and classification of first-episode psychosis. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling rate of about 8.13 Hz (123 ms), using wavelengths of 780, 805 and 830 nm. Absorbance changes were converted to oxy- and deoxyhaemoglobin concentrations with the Beer-Lambert equation. Participants performed live face-processing tasks: DirectPositive, DirectNegative, DivertPositive and DivertNegative. The release holds 373 recordings from 47 participants.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,10 +42,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "classification"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -114,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3df8ccbecc1658f387b441511499b466dc2f8f96d21cd6bd70d09ad21f3be44a"
+  "source_hash": "f97989436b9a8ff96c6a14c50aa3209f3c9aff5cd7ceb0ee3fce7edb3fa81a0b"
 }
