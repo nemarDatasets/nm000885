@@ -25,7 +25,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fpsyt.2025.1518762.txt) says: \"The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids",
       "Version": "a592a70c51",
       "CodeURL": "https://github.com/nemarDatasets/nm000885/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -50,5 +50,5 @@
     "National Institute of Mental Health, R01MH107573",
     "National Institute of Mental Health, R01 MH119430"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }

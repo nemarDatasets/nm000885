@@ -6,7 +6,7 @@ P1-2 UNRESOLVED (pending) config 4eab3d511d has participants_note; dataset_text.
 
 ## Why UNRESOLVED
 The conversion is still running. It is not a failure.
-- R6/work/dryad_10_5061_dryad_gxd2547xn/STATE, last line: `2026-11-05T11:13:40Z fb-l9-r2-4eab3d511d CONVERT start commit=4eab3d511d`. There is no CONVERT_DONE, GATE or gated_ok line yet.
+- R6<PATH_TO_DATA> last line: `2026-11-05T11:13:40Z fb-l9-r2-4eab3d511d CONVERT start commit=4eab3d511d`. There is no CONVERT_DONE, GATE or gated_ok line yet.
 - conv/convert.log: `[11:36:24] 76/373 ok=76`. That is about 25 files every 7 min, so CONVERT_DONE should come at about 13:00Z, with the gate after it.
 - conv/ holds only convert.log and stage/. There is no conversion_report, gate_report or bids/README yet, and R6/loadcheck/dryad_10_5061_dryad_gxd2547xn.json is still the one for the old tree.
 - Fix: none needed. Let the job finish, then re-run this check. The items still open are listed under "To re-check".

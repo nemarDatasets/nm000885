@@ -2,7 +2,7 @@ VERDICT: FIX
 
 # QA review: dryad_10_5061_dryad_gxd2547xn (lane 9, 5 Nov)
 
-Tree: R6/work/dryad_10_5061_dryad_gxd2547xn/bids (converted 09:55Z, snapshot c23d9f42a1, config configs/dryad_10_5061_dryad_gxd2547xn.json).
+Tree: R6<PATH_TO_DATA> (converted 09:55Z, snapshot c23d9f42a1, config configs/dryad_10_5061_dryad_gxd2547xn.json).
 Packet R6/reviews/packets/dryad_10_5061_dryad_gxd2547xn.md (10:37Z, newer than gate_report 09:57Z). No previous review file.
 
 ## Summary

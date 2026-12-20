@@ -6,7 +6,7 @@
 - Title (repository metadata): Deep multimodal representations and classification of first-episode psychosis via live face processing
 - Retrieved: 2026-11-04T11:13:47Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 2 of 2 original files (2,297,078,477 of 2,297,078,477 bytes), same relative paths as released.
+- Files: 8 retained provenance, license, and manifest text files in sourcedata/ (README, LICENCE-source.txt, subject_map.tsv, paper/10.3389_fpsyt.2025.1518762.txt, paper/LICENSE.txt, and dryad_10.5061_dryad.gxd2547xn/{README.md,MANIFEST.tsv,EXCLUDED.tsv}); the upstream data.tar.gz bundle containing excluded EEG and OpenFace files is omitted from this fNIRS-only release.
 - Checksums: dryad_10.5061_dryad.gxd2547xn/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 2}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 4 files) are not part of the release and are not included.
 

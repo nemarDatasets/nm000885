@@ -1,32 +1,35 @@
-1.0.17 2026-12-15
+1.0.18	2026-12-20
+  - Replaced LICENSE with official NEMAR CC0-1.0 text, reconciled sourcedata/README and README for the fNIRS-only release (8 retained provenance files, data.tar.gz omitted), stated per-recording channel count (402 at 8.13 Hz), and scrubbed workstation paths in code/.
+
+1.0.17	2026-12-15
   - Update metadata date.
 
-1.0.16 2026-12-06
+1.0.16	2026-12-06
   - removed 2 redundant original source file(s) (2 x .json) from the release tree.
   - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - removed 2 README sentence(s) that claim archives/documents are shipped although none is tracked.
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
-1.0.15 2026-12-02
-  - Omitted sourcedata/dryad_10.5061_dryad.gxd2547xn/data.tar.gz so this repository is strictly an fNIRS-only release matching the README (EEG and OpenFace files excluded from both conversion and repository).
+1.0.15	2026-12-02
+  - Omitted sourcedata / dryad_10.5061_dryad.gxd2547xn / data.tar.gz so this repository is strictly an fNIRS-only release matching the README (EEG and OpenFace files excluded from both conversion and repository).
   - Removed stale no-licence and private-copy boilerplate and updated sourcedata/README and EXCLUDED.tsv.
 
-1.0.14 2026-12-02
+1.0.14	2026-12-02
   - Enrichment: Name 'Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.3389_fpsyt.2025.1518762.pdf from README.
+  - Enrichment: removed stale file reference sourcedata / paper / 10.3389_fpsyt.2025.1518762.pdf from README.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-28
+1.0.13	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.12 2026-11-28
+1.0.12	2026-11-28
   - README: 1 groups of identical recordings documented; list added as code/identical_recordings.tsv. No data file changed.
-1.0.11 2026-11-28
+1.0.11	2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.10
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
