@@ -143,5 +143,5 @@ The original upstream files that the BIDS conversion was made from (2 x .json) a
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-DirectNegative_events.json`, `task-DirectPositive_events.json`, `task-DivertNegative_events.json`, `task-DivertPositive_events.json`: BIDS root metadata, task event sidecars, and official `CC0-1.0` license text.
 - `sub-FEP01/` .. `sub-FEP21/` (`18` FEP folders, excluding `sub-FEP03, sub-FEP06, sub-FEP10`) and `sub-TD01/` .. `sub-TD31/` (`29` TD folders, excluding `sub-TD07, sub-TD16`; `47` participant folders total, `sub-*/nirs/`): `373` `*_nirs.snirf` recordings (`402` channels at `8.13` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `sourcedata/`: `7` retained upstream provenance files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.

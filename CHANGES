@@ -1,3 +1,6 @@
+1.0.21	2026-12-20
+  - Removed legacy participant-label crosswalk file, sanitized metadata references in code/, and verified monotonic CHANGES chronology.
+
 1.0.20	2026-12-20
   - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
 
@@ -37,37 +40,37 @@
   - README: 1 groups of identical recordings documented; list added as code/identical_recordings.tsv. No data file changed.
 1.0.11	2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
-1.0.10	2026-12-20
+1.0.10	2026-11-28
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.9	2026-12-20
+1.0.9	2026-11-28
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
 
-1.0.8	2026-12-20
+1.0.8	2026-11-28
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
-1.0.7	2026-12-20
+1.0.7	2026-11-28
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.6	2026-12-20
+1.0.6	2026-11-28
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during live face gaze with emotional clips in first-episode psychosis and controls (Singh et al. 2025).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
-1.0.5	2026-12-20
+1.0.5	2026-11-28
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.4	2026-12-20
+1.0.4	2026-11-28
   - Track 2 wave DCE enrichment (the depositor 2026-11-11), additions only: nothing already in the deposit was changed.
   - 4 events.json file(s): Levels of the "trial_type" column added (12 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.3	2026-12-20
+1.0.3	2026-11-28
   - Track 2 enrichment (the depositor 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (5 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5061/dryad.gxd2547xn).
 
-1.0.2	2026-12-20
+1.0.2	2026-11-28
   - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 1d43874a9b19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.3389_fpsyt.2025.1518762.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
@@ -75,12 +78,12 @@
   - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
-1.0.1	2026-12-20
+1.0.1	2026-11-28
   - sourcedata/ added: the original release files exactly as downloaded (2 files, 2,297,078,477 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 274 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 294 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 261 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 32 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
-1.0.0	2026-12-20
+1.0.0	2026-11-28
   - Initial NEMAR BIDS deposit.

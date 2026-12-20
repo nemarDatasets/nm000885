@@ -16,13 +16,13 @@
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
   "source_kind": "deposit sourcedata/paper copy (PDF)",
   "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf",
-  "indexed_text": "text/nm000885__0.txt",
+  "indexed_text": "upstream_text_record",
   "kind": "paper",
   "first_author": "Rahul Singh",
   "year": 2025,
   "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
-  "plain_text": "text/nm000885.txt",
-  "meta": "text/nm000885.meta.json"
+  "plain_text": "upstream_text_record",
+  "meta": "upstream_metadata_record"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks https://doi.org/10.5061/dryad.gxd2547xn and doi 10.3389/fpsyt.2025.1518762",
     "quote": "The raw data supporting the conclusions of this article will be made available by the authors at Dryad",
     "location": "page 10",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 58 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 58 of upstream_text_record]"
    },
    {
     "what": "N",
@@ -41,7 +41,7 @@
     "deposit": "47 sub-* folders, 373 recordings (release README: TD 01-31, FEP 01-21, gaps = discarded for motion)",
     "quote": "Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2 ± 4.1 years) and 19 typical controls",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record]"
    },
    {
     "what": "task",
@@ -49,7 +49,7 @@
     "deposit": "TaskName DirectPositive, DivertNegative, DivertPositive, DirectNegative",
     "quote": "In both conditions of direct and diverted face gaze, the subject was instructed to gaze at the eyes of their partner",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record]"
    },
    {
     "what": "device",
@@ -57,7 +57,7 @@
     "deposit": "8.13008 Hz table export, 134 channels per file",
     "quote": "A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz).",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    {
     "what": "authors",
@@ -80,7 +80,7 @@
     "value": "Shimadzu",
     "quote": "A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz).",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -91,7 +91,7 @@
     "value": "LABNIRS",
     "quote": "A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz).",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -106,7 +106,7 @@
     ],
     "quote": "Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 20 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -120,7 +120,7 @@
     "value": 8.13,
     "quote": "was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz)",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -134,7 +134,7 @@
     "value": 40,
     "quote": "Forty emitters and forty detectors (80 optodes total) were placed in the cap in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "disagree"
   },
@@ -148,7 +148,7 @@
     "value": 40,
     "quote": "Forty emitters and forty detectors (80 optodes total) were placed in the cap in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "disagree"
   },
@@ -162,7 +162,7 @@
     "value": 134,
     "quote": "Forty emitters and forty detectors (80 optodes total) were placed in the cap in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -176,7 +176,7 @@
     ],
     "quote": "The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm.",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 20 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -187,7 +187,7 @@
     "value": "custom caps with interspersed optode and EEG electrode holders",
     "quote": "Custom-made caps with interspersed optode and electrode holders were used to acquire concurrent fNIRS and EEG signals",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 20 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 20 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -203,7 +203,7 @@
     ],
     "quote": "in a 134-channel layout covering frontal, parietal, temporal, and occipital lobes",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 4, paragraph 19 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -217,7 +217,7 @@
     "value": 33,
     "quote": "Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2 ± 4.1 years) and 19 typical controls",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "disagree",
    "note": "14 first-episode psychosis patients + 19 typical controls in the paper; the release has 47 subjects"
@@ -232,7 +232,7 @@
     },
     "quote": "Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2 ± 4.1 years) and 19 typical controls (8 females, 8 males and 3 identi",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "fill",
    "note": "controls 25.1 +/- 9.0 years (same sentence)"
@@ -247,7 +247,7 @@
     },
     "quote": "mean age: 24.2 ± 4.1 years",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "fill",
    "note": "controls SD 9.0 (same sentence)"
@@ -259,7 +259,7 @@
     "value": "years",
     "quote": "mean age: 24.2 ± 4.1 years",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -273,7 +273,7 @@
     ],
     "quote": "in both typically developing (TD) and FEP participants",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 2, paragraph 12 of text/nm000885__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 2, paragraph 12 of upstream_text_record]"
    },
    "verdict": "fill"
   }
@@ -283,7 +283,7 @@
    "value": "Yale University Human Investigation Committee / Yale Human Research Protection Program",
    "quote": "approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program.",
    "location": "page 3 ; page 10",
-   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of text/nm000885__0.txt] ; https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 59 of text/nm000885__0.txt]"
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 3, paragraph 15 of upstream_text_record] ; https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 59 of upstream_text_record]"
   },
   "protocol_number": {
    "value": {
@@ -292,13 +292,13 @@
    },
    "quote": "in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients)",
    "location": "page 10",
-   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 59 of text/nm000885__0.txt]"
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 59 of upstream_text_record]"
   },
   "consent": {
    "value": "written informed consent from all participants",
    "quote": "The participants provided their written informed consent to participate in this study",
    "location": "page 10",
-   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 59 of text/nm000885__0.txt]"
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11934110.1/PMC11934110.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyt.2025.1518762; page 10, paragraph 59 of upstream_text_record]"
   }
  },
  "name_check": {
