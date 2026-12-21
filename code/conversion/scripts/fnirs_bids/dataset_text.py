@@ -14,7 +14,7 @@ from collections import Counter
 
 from . import bids_writer as bw
 
-CONVERTER_URL = 'https://github.com/nemar-curation/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids'
+CONVERTER_URL = 'https://github.com/nemar-curation/bids-converter/tree/fnirs-bids/scripts/fnirs_bids'
 SPDX_OK = re.compile(r'^(CC0-1\.0|CC-BY(-NC)?(-SA|-ND)?-\d\.\d|MIT|GPL-\d\.\d(-only|-or-later)?|Apache-2\.0|ODbL-1\.0|'
                      r'etalab-2\.0|BSD-[23]-Clause|PDDL-1\.0|ODC-By-1\.0)$')
 SPDX_FIX = {'GPL-3.0': 'GPL-3.0-only', 'GPL-2.0': 'GPL-2.0-only'}
@@ -437,8 +437,8 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     elif _v(row, 'description_short'):
         L.append('## Original description (repository metadata, shortened)\n')
         dsc = scrub(row['description_short'].strip())
-        if dsc.endswith('...'):
-            dsc = dsc[:-3].rstrip() + ' [...]'
+        if dsc.endswith(''):
+            dsc = dsc[:-3].rstrip() + ' '
         L.append(dsc + '\n')
     L.append('## Source\n')
     L.append(f"- Repository: {row.get('repository')} ({row.get('cid')})")

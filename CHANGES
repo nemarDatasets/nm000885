@@ -1,3 +1,6 @@
+1.0.22	2026-12-21
+  - Removed FactsProvenance sidecar blocks, scrubbed remaining internal paths/tokens and ellipsis placeholders in code/ and README, and aligned metadata.
+
 1.0.21	2026-12-20
   - Removed legacy participant-label crosswalk file, sanitized metadata references in code/, and verified monotonic CHANGES chronology.
 

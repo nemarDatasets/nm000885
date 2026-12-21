@@ -92,7 +92,7 @@ A description of the contents of fNIRS files:
 * Column 6 is the total oxyhemoglobin concentration of ch1.
 * Column 7 is the oxyhemoglobin concentration of ch2.
 * Column 8 is the de-oxyhemoglobin concentration of ch2.
-* \[...]
+* \
 * The final column is the total oxyhemoglobin concentration of ch134.
 
 Columns indicated by […] continue in the pattern of three columns per channel corresponding to oxyhemoglobin, de-oxyhemoglobin, and total-oxyhemoglobin concentration in that order. There are a total of 134 channels.

@@ -118,7 +118,7 @@
     {
       "Name": "fnirs_bids",
       "Version": "a592a70c51",
-      "CodeURL": "https://github.com/nemar-curation/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemar-curation/bids-converter/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS deposit"
     }
   ],
@@ -201,7 +201,7 @@ NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 ## Original description (repository metadata, shortened)
 
-Schizophrenia is a severe psychiatric disorder associated with a wide range of cognitive and neurophysiological dysfunctions and long-term social difficulties. Early detection is expected to reduce the burden of disease by initiating early treatment. In this paper, we test the hypothesis that the [...]
+Schizophrenia is a severe psychiatric disorder associated with a wide range of cognitive and neurophysiological dysfunctions and long-term social difficulties. Early detection is expected to reduce the burden of disease by initiating early treatment. In this paper, we test the hypothesis that the 
 
 ## Source
 
@@ -247,7 +247,7 @@ Acquisition facts that the recording files do not state, with where each value c
 | Fact | Value | Source | Quote | Confidence |
 |---|---|---|---|---|
 | Device | Shimadzu LABNIRS | https://doi.org/10.3389/fpsyt.2025.1518762 (Singh et al. 2025 Front Psychiatry, PMC11934110; preprint PMC11581048) | A Shimadzu LABNIRS system (Shimadzu Corp., Kyoto, Japan) was used to collect fNIRS data at a sampling rate of 123 ms (8.13 Hz). | paper |
-| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/... | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 
+| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/ | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 
 ```
 ## sample sub-FEP01/nirs/sub-FEP01_task-DirectNegative_run-1_nirs.json
 ```
