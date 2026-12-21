@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis during live face processing. The data are oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system across four tasks (direct and divert gaze with positive and negative expressions). The recordings were collected to support deep multimodal representation learning and classification of first-episode psychosis. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling rate of about 8.13 Hz (123 ms), using wavelengths of 780, 805 and 830 nm. Absorbance changes were converted to oxy- and deoxyhaemoglobin concentrations with the Beer-Lambert equation. Participants performed live face-processing tasks: DirectPositive, DirectNegative, DivertPositive and DivertNegative. The release holds 373 recordings from 47 participants.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and patients with first-episode psychosis (FEP) during live face processing. Recordings were acquired with a Shimadzu LABNIRS system across four tasks (direct and divert gaze, positive and negative expressions). The data are released as oxygenated and deoxygenated haemoglobin concentration changes and were used to test deep multimodal representation learning for classifying first-episode psychosis. This is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling interval of 123 ms (8.13 Hz) using wavelengths of 780, 805 and 830 nm. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations with the Beer-Lambert equation. Participants performed live face-processing tasks (DirectNegative, DirectPositive, DivertNegative, DivertPositive).",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,20 +34,21 @@
       "term": "first-episode psychosis"
     },
     {
-      "term": "face processing"
-    },
-    {
       "term": "Schizophrenia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "face processing"
     },
     {
       "term": "hemoglobin concentration"
+    },
+    {
+      "term": "deep learning"
+    },
+    {
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -116,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f97989436b9a8ff96c6a14c50aa3209f3c9aff5cd7ceb0ee3fce7edb3fa81a0b"
+  "source_hash": "a750203beae68856bee01d6d1a4e165d00c6a959f7112e3aab4dcd31d2efada7"
 }
