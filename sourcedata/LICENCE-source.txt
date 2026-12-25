@@ -1,4 +1,0 @@
-Licence of the original release (dryad:10.5061/dryad.gxd2547xn) as stated by the source: CC0-1.0
-Licence URL: https://creativecommons.org/publicdomain/zero/1.0/legalcode
-Licence statement source: DataCite rightsList
-Redistribution (census reading of the licence): open
