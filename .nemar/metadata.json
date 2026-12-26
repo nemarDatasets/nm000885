@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis during live face processing. The recordings were acquired with a Shimadzu LABNIRS system and cover four tasks (direct and divert gaze, positive and negative conditions). They are released as oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF). The data support multimodal deep-learning representation and classification of first-episode psychosis.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling interval of 123 ms (8.13 Hz) during live face-processing tasks. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. The release contains 373 recordings from 47 participants (typical controls and first-episode psychosis patients), converted unchanged to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and first-episode psychosis (FEP) patients during live face processing tasks. It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF). The data support multimodal deep representation learning and classification of early psychosis.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz (123 ms sampling) during live face-processing tasks (DirectPositive, DirectNegative, DivertPositive, DivertNegative). Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. The release contains 373 recordings from 47 participants.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,10 +42,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     },
     {
-      "term": "classification"
+      "term": "deep learning"
     }
   ],
   "related_identifiers": [
@@ -114,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c6657c89823a637c90b1ba4b1ee57b55a803bc89ceb10c19818f46963c3c5a78"
+  "source_hash": "54885d7fada3c731e76ebcf8f46ca335c332b1075d6c98c3457ad0d0c58d4f8d"
 }
