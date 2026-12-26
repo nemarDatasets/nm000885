@@ -2,7 +2,7 @@
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit a592a70c51 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/dryad_10_5061_dryad_gxd2547xn.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/dryad_10.5061_dryad.gxd2547xn/ into a new directory (python + requirements.txt).
+- conversion/run.sh: the command used for the conversion. It expects the release files (from https://doi.org/10.5061/dryad.gxd2547xn) in sourcedata/dryad_10.5061_dryad.gxd2547xn/ and the input table census_measure.json; neither is included, so it does not run as is.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.

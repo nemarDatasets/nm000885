@@ -1,21 +1,31 @@
 # Deep multimodal representations and classification of first-episode psychosis via live face processing
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+This is an fNIRS-only copy. It holds no sourcedata/ folder: the original release files, including the EEG and OpenFace data, are at https://doi.org/10.5061/dryad.gxd2547xn.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffpsyt.2025.1518762-blue)](https://doi.org/10.3389/fpsyt.2025.1518762)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
 - dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- The associated paper (text copy in upstream release metadata (sourcedata/ removed)) says: "The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
-## Original description (repository metadata, shortened)
+- The associated paper (doi:10.3389/fpsyt.2025.1518762) says: "The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
+## Overview
 
-Schizophrenia is a severe psychiatric disorder associated with a wide range of cognitive and neurophysiological dysfunctions and long-term social difficulties. Early detection is expected to reduce the burden of disease by initiating early treatment. In this paper, we test the hypothesis that the 
+This dataset holds fNIRS recordings of patients with first-episode psychosis (FEP) and typically developed (TD) participants during live face-to-face interaction. The study tests whether combining fNIRS, EEG, facial features and clinical information predicts early psychosis better than a single modality. Only the fNIRS part of the release is included here.
 
+Task, as described in the paper (doi:10.3389/fpsyt.2025.1518762): participant and partner sit 140 cm apart with a glass panel between them that switches between clear and opaque. The partner watches a 4 s movie clip, then looks for 5 s at the participant's eyes (direct gaze) or shoulder (diverted gaze). This 9 s sequence is done twice, followed by 12 s of rest with the glass opaque. The resulting 30 s block is repeated three times per run.
+
+| Task label | Partner's gaze | Partner's movie clip |
+|---|---|---|
+| DirectPositive | direct | positive |
+| DirectNegative | direct | negative |
+| DivertPositive | diverted | positive |
+| DivertNegative | diverted | negative |
+
+Run 1 and run 2 are the first and second run of a condition (RUNID in the release file names).
 
 ## Citation and contact
 
-Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek, Cenk, Zhang, Xian, Noah, J. Adam, Krishnaswamy, Smita. "Deep multimodal representations and classification of first-episode psychosis via live face processing". https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek, Cenk, Zhang, Xian, Noah, J. Adam, Krishnaswamy, Smita. "Deep multimodal representations and classification of first-episode psychosis via live face processing". https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn. This deposit is a BIDS conversion of the fNIRS files of that release.
 
 ## Source
 
@@ -24,19 +34,22 @@ Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek
 - URL: https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn
 - Creators (repository metadata): Hirsch, Joy; Sing, Rahul; Zhang, Yanlei; Bhaskar, Dhananjay; Srihari, Vinod; Tek, Cenk; Zhang, Xian; Noah, J. Adam; Krishnaswamy, Smita
 - Publication year: 2025
+- Version converted: 2 (the published Dryad version, 17 March 2025; files data.tar.gz and README.md)
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.3389/fpsyt.2025.1518762 (Deep multimodal representations and classification of first-episode psychosis via live face processing) [paper link (confirmed, repo;reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics
 
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program.; in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients).
-
+- Licence: CC0-1.0, as declared by the source repository.
+- Ethics, quoted from the paper (doi:10.3389/fpsyt.2025.1518762) and recorded in dataset_description.json:
+  - "All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC # 1501015178)."
+  - "The studies involving humans were approved by Yale Human Research Protection Program."
+  - "The participants provided their written informed consent to participate in this study in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC-1501015178 (patients)."
 
 ## At a glance
 
-- 47 participant(s); 373 SNIRF recording(s); task(s): DirectNegative, DirectPositive, DivertNegative, DivertPositive; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is converted from upstream recordings; see the Conversion section).
+- 47 participant(s); 373 SNIRF recording(s); task(s): DirectNegative, DirectPositive, DivertNegative, DivertPositive; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (see the Conversion section).
 
 ## Contents of this copy
 
@@ -51,7 +64,7 @@ Hirsch, Joy, Sing, Rahul, Zhang, Yanlei, Bhaskar, Dhananjay, Srihari, Vinod, Tek
 
 ## Participants
 
-- participants.tsv lists the 47 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- participants.tsv lists the 47 converted subjects. Columns are participant_id and group (FEP or TD, from the subject class in the release file names); see the notes below for what the release states about the participants.
 - Release README: 'SUBJECTCLASS indicates the type of subject, which can be either a TD (typically developed) individual or a FEP (First Episode Psychosis) patient.' Subject labels keep the TD/FEP class and number (TD01-TD31, FEP01-FEP21 in the release).
 - Release README: 'For TD, it ranges from 01 to 31, and for FEP patients it ranges from 01 to 21. Note that the missing numbers indicate that there were excessive motion artifacts and we had to discard the corresponding recordings.' These are subject numbers, not ages.
 - Paper (doi:10.3389/fpsyt.2025.1518762), scope as stated there and possibly a subset of this release: 'Our study involved 14 FEP patients (2 females, 12 males; mean age: 24.2±4.1 years) and 19 typical controls'. No per-subject demographics are in the release.
@@ -107,23 +120,23 @@ Acquisition facts that the recording files do not state, with where each value c
 - some channels are NaN for the whole recording in the source (e.g. channel 131 in sub-FEP01 DirectNegative run-1), kept as exported.
 - HbT channels are in a second SNIRF data block (/nirs/data2, same time vector); readers that load only /nirs/data1 (MNE-Python) see HbO/HbR only. channels.tsv lists all channels (HbT as MISC).
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- upstream release metadata (sourcedata/ removed): provenance, README, and manifest files from the source release (data.tar.gz containing excluded EEG and OpenFace modalities has been omitted from this fNIRS-only release; full archive remains at https://doi.org/10.5061/dryad.gxd2547xn) (see upstream release metadata (sourcedata/ removed) for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 274 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 294 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 261 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 32 outlier recordings.
+- code/conversion/: the conversion code and the inputs kept for this copy. It cannot be re-run from this repository alone: the release files must be downloaded from https://doi.org/10.5061/dryad.gxd2547xn, and one input table (census_measure.json) is not included.
+- code/processing/: fNIRS processing script (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README. The files already hold HbO/HbR, so the optical density, scalp-coupling and Beer-Lambert steps are skipped (hb_already = True in config.py).
+- code/qc/: channel layout is consistent, with 32 outlier recordings. The unit check flags all 373 recordings: read as mM.cm, the values are larger than expected for haemoglobin changes.
+- Treat the haemoglobin unit as uncertain. The release and the paper do not state it; mM.cm in channels.tsv comes from the manufacturer's brochure. Do not rely on absolute amplitudes.
 
 ## Paper and verification
 
 - Paper: Rahul Singh (first author) (2025). Deep multimodal representations and classification of first-episode psychosis via live face processing. Frontiers in Psychiatry. https://doi.org/10.3389/fpsyt.2025.1518762
 - Association with this dataset: confirmed (data statement: raw data at Dryad doi 10.5061/dryad.gxd2547xn / deposit ReferencesAndLinks https://doi.org/10.5061/dryad.gxd2547xn and doi 10.3389/fpsyt.2025.15 ; N: 14 FEP patients + 19 typical controls analysed / deposit 47 sub-* folders, 373 recordings (release README: TD 01-31, FEP 01-21, gaps = discarded for motion); task: live face gaze (direct / diverted) with positive / negative movie clips / deposit TaskName DirectPositive, DivertNegative, DivertPositive, DirectNegative; device: Shimadzu LABNIRS, 8.13 Hz, 780/805/830 nm, 40 emitters + 40 detectors, 134 channels / deposit 8.13008 Hz table export, 134 channels per file; authors: Singh R, ..., Hirsch J, Krishnaswamy S (Yale) / deposit Authors: Hirsch, Joy; Sing, Rahul; Zhang, Yanlei; Bhaskar, Dhananjay; Srihari, Vinod; Tek, Cenk ).
-- Checked against this deposit at commit 1d43874a9b19 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against an earlier version of this deposit (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (2): device.sampling_rate_hz (8.13); placement.n_channels (134).
-- Filled in from the paper (4): CapManufacturersModelName = custom in *_nirs.json (373 files) (doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 20); Manufacturer = Shimadzu in *_nirs.json (373 files) (doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19); ManufacturersModelName = LABNIRS in *_nirs.json (373 files) (doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19); EthicsApprovals = approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were ap  in dataset_description.json (doi:10.3389/fpsyt.2025.1518762, page 3 ; page 10, paragraph 15).
+- Filled in from the paper (4): CapManufacturersModelName = custom in *_nirs.json (373 files) (doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 20); Manufacturer = Shimadzu in *_nirs.json (373 files) (doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19); ManufacturersModelName = LABNIRS in *_nirs.json (373 files) (doi:10.3389/fpsyt.2025.1518762, page 4, paragraph 19); EthicsApprovals in dataset_description.json (doi:10.3389/fpsyt.2025.1518762, sections 2.1.1 and Ethics statement).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): device.wavelengths_nm (780, 805, 830); placement.sd_distance_mm (27.5, 30); placement.regions (frontal lobe, parietal lobe, temporal lobe, occipital lobe); participants.age_mean (FEP: 24.2; controls: 25.1); participants.age_sd (FEP: 4.1; controls: 9); participants.age_unit (years); participants.population (adults, patients: first-episode psychosis).
 - Disagrees (3): placement.n_sources: deposit 134, paper 40; placement.n_detectors: deposit 134, paper 40; participants.n: deposit 47, paper 33. The data were kept; see Known issues.
-- Ethics (paper): "approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program." "in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients)" (doi:10.3389/fpsyt.2025.1518762, page 3 ; page 10, paragraph 15); consent: "The participants provided their written informed consent to participate in this study".
+- Ethics (paper): see the Licence and ethics section.
 
 ## Overlap, identical recordings and missing values (checked 2026-11-28)
 - Identical recordings inside this dataset: 1 groups (2 files) hold exactly the same data values under different labels (for example sub-FEP04_task-DivertPositive_run-1 = sub-FEP04_task-DivertPositive_run-2); all groups are listed in code/identical_recordings.tsv. The converter writes one output per source file and compared every output with its source file (equal), so these files have identical content in the release; which label is the right one is not known.
@@ -133,7 +146,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source files not included in this release
 
-The original upstream files that the BIDS conversion was made from (2 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The release consists of data.tar.gz (fNIRS, EEG and OpenFace files) and README.md. Neither is part of this repository; both are available at https://doi.org/10.5061/dryad.gxd2547xn.
 
 ## Per-recording channel counts and sampling rates
 
@@ -145,5 +158,4 @@ The original upstream files that the BIDS conversion was made from (2 x .json) a
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-DirectNegative_events.json`, `task-DirectPositive_events.json`, `task-DivertNegative_events.json`, `task-DivertPositive_events.json`: BIDS root metadata, task event sidecars, and official `CC0-1.0` license text.
 - `sub-FEP01/` .. `sub-FEP21/` (`18` FEP folders, excluding `sub-FEP03, sub-FEP06, sub-FEP10`) and `sub-TD01/` .. `sub-TD31/` (`29` TD folders, excluding `sub-TD07, sub-TD16`; `47` participant folders total, `sub-*/nirs/`): `373` `*_nirs.snirf` recordings (`402` channels at `8.13` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `sourcedata/`: `7` retained upstream provenance files (see `upstream release metadata (sourcedata/ removed)`).
 - `code/`: BIDS conversion and curation scripts.

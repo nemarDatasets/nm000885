@@ -1,48 +1,48 @@
-participant_id
-sub-FEP01
-sub-FEP02
-sub-FEP04
-sub-FEP05
-sub-FEP07
-sub-FEP08
-sub-FEP09
-sub-FEP11
-sub-FEP12
-sub-FEP13
-sub-FEP14
-sub-FEP15
-sub-FEP16
-sub-FEP17
-sub-FEP18
-sub-FEP19
-sub-FEP20
-sub-FEP21
-sub-TD01
-sub-TD02
-sub-TD03
-sub-TD04
-sub-TD05
-sub-TD06
-sub-TD08
-sub-TD09
-sub-TD10
-sub-TD11
-sub-TD12
-sub-TD13
-sub-TD14
-sub-TD15
-sub-TD17
-sub-TD18
-sub-TD19
-sub-TD20
-sub-TD21
-sub-TD22
-sub-TD23
-sub-TD24
-sub-TD25
-sub-TD26
-sub-TD27
-sub-TD28
-sub-TD29
-sub-TD30
-sub-TD31
+participant_id	group
+sub-FEP01	FEP
+sub-FEP02	FEP
+sub-FEP04	FEP
+sub-FEP05	FEP
+sub-FEP07	FEP
+sub-FEP08	FEP
+sub-FEP09	FEP
+sub-FEP11	FEP
+sub-FEP12	FEP
+sub-FEP13	FEP
+sub-FEP14	FEP
+sub-FEP15	FEP
+sub-FEP16	FEP
+sub-FEP17	FEP
+sub-FEP18	FEP
+sub-FEP19	FEP
+sub-FEP20	FEP
+sub-FEP21	FEP
+sub-TD01	TD
+sub-TD02	TD
+sub-TD03	TD
+sub-TD04	TD
+sub-TD05	TD
+sub-TD06	TD
+sub-TD08	TD
+sub-TD09	TD
+sub-TD10	TD
+sub-TD11	TD
+sub-TD12	TD
+sub-TD13	TD
+sub-TD14	TD
+sub-TD15	TD
+sub-TD17	TD
+sub-TD18	TD
+sub-TD19	TD
+sub-TD20	TD
+sub-TD21	TD
+sub-TD22	TD
+sub-TD23	TD
+sub-TD24	TD
+sub-TD25	TD
+sub-TD26	TD
+sub-TD27	TD
+sub-TD28	TD
+sub-TD29	TD
+sub-TD30	TD
+sub-TD31	TD

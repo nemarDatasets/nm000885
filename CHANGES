@@ -1,4 +1,11 @@
-1.0.22	2026-12-21
+1.0.23	2026-12-26
+  - README: scope stated as fNIRS only, with data.tar.gz (EEG and OpenFace) not in the repository; removed statements about a sourcedata/ folder that is not present.
+  - README: complete overview, task table, unit caveat and a correct account of what the conversion code needs to run.
+  - dataset_description.json: EthicsApprovals now holds three separate exact quotes from the paper; SourceDatasets Version set to 2, the published Dryad version.
+  - participants.tsv: group column (FEP, TD) added and described in participants.json.
+  - code/: comments naming other repositories removed; run instructions corrected. No recording, channel or event file changed.
+
+1.0.22	2026-12-25
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed FactsProvenance sidecar blocks, scrubbed remaining internal paths/tokens and ellipsis placeholders in code/ and README, and aligned metadata.
 
@@ -9,10 +16,10 @@
   - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
 
 1.0.19	2026-12-20
-  - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and upstream release metadata (sourcedata/ removed) provenance notes, and dated historical CHANGES headers.
+  - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and sourcedata/ notes (no longer in this copy) provenance notes, and dated historical CHANGES headers.
 
 1.0.18	2026-12-20
-  - Replaced LICENSE with official NEMAR CC0-1.0 text, reconciled upstream release metadata (sourcedata/ removed) and README for the fNIRS-only release (8 retained provenance files, data.tar.gz omitted), stated per-recording channel count (402 at 8.13 Hz), and scrubbed workstation paths in code/.
+  - Replaced LICENSE with official NEMAR CC0-1.0 text, reconciled sourcedata/ notes (no longer in this copy) and README for the fNIRS-only release (8 retained provenance files, data.tar.gz omitted), stated per-recording channel count (402 at 8.13 Hz), and scrubbed workstation paths in code/.
 
 1.0.17	2026-12-15
   - Update metadata date.
@@ -25,7 +32,7 @@
 
 1.0.15	2026-12-02
   - Omitted sourcedata / dryad_10.5061_dryad.gxd2547xn / data.tar.gz so this repository is strictly an fNIRS-only release matching the README (EEG and OpenFace files excluded from both conversion and repository).
-  - Removed stale no-licence and private-copy boilerplate and updated upstream release metadata (sourcedata/ removed) and EXCLUDED.tsv.
+  - Removed stale no-licence and private-copy boilerplate and updated sourcedata/ notes (no longer in this copy) and EXCLUDED.tsv.
 
 1.0.14	2026-12-02
   - Enrichment: Name 'Deep multimodal representations and classification of first-episode psychosis via live face processing (fNIRS)' -> author title.
@@ -45,7 +52,7 @@
 1.0.11	2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.10	2026-11-28
-  - upstream release metadata (sourcedata/ removed): removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - sourcedata/ notes (no longer in this copy): removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.9	2026-11-28
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
@@ -76,16 +83,16 @@
 
 1.0.2	2026-11-28
   - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 1d43874a9b19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - upstream release metadata (sourcedata/ removed) added: 10.3389_fpsyt.2025.1518762.txt (CC-BY).
+  - sourcedata/ notes (no longer in this copy) added: 10.3389_fpsyt.2025.1518762.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: CapManufacturersModelName, Manufacturer, ManufacturersModelName added to 373 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1	2026-11-28
-  - sourcedata/ added: the original release files exactly as downloaded (2 files, 2,297,078,477 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (upstream release metadata (sourcedata/ removed)).
+  - sourcedata/ added: the original release files exactly as downloaded (2 files, 2,297,078,477 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/ notes (no longer in this copy)).
   - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - upstream release metadata (sourcedata/ removed) added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - sourcedata/ notes (no longer in this copy) added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 274 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 294 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 261 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 32 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 

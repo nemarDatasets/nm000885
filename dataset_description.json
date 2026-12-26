@@ -22,7 +22,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in 10.3389/fpsyt.2025.1518762) says: \"The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (doi:10.3389/fpsyt.2025.1518762) says: \"The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
     },
     {
       "Name": "fnirs_bids",
@@ -35,13 +35,14 @@
     {
       "DOI": "10.5061/dryad.gxd2547xn",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547xn",
-      "Version": "1"
+      "Version": "2"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyt.2025.1518762).",
   "EthicsApprovals": [
-    "approved by the Yale University Human Investigation Committee (HIC # 1501015178) || The studies involving humans were approved by Yale Human Research Protection Program.",
-    "in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC- 1501015178 (patients)"
+    "All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC # 1501015178).",
+    "The studies involving humans were approved by Yale Human Research Protection Program.",
+    "The participants provided their written informed consent to participate in this study in accordance with protocol # HIC-2000028094 (typical subjects) and protocol # HIC-1501015178 (patients)."
   ],
   "Funding": [
     "National Institute of General Medical Sciences, R01GM135929",
@@ -50,5 +51,5 @@
     "National Institute of Mental Health, R01MH107573",
     "National Institute of Mental Health, R01 MH119430"
   ],
-  "Version": "1.0.22"
+  "Version": "1.0.23"
 }
