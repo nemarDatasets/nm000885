@@ -19,7 +19,7 @@
   - Listed root task-*_events.json and exact participant folders in README Directory layout, sanitized conversion script comments and sourcedata/ notes (no longer in this copy) provenance notes, and dated historical CHANGES headers.
 
 1.0.18	2026-12-20
-  - Replaced LICENSE with official NEMAR CC0-1.0 text, reconciled sourcedata/ notes (no longer in this copy) and README for the fNIRS-only release (8 retained provenance files, data.tar.gz omitted), stated per-recording channel count (402 at 8.13 Hz), and scrubbed workstation paths in code/.
+  - Replaced LICENSE with official NEMAR CC0-1.0 text, reconciled sourcedata/ notes (no longer in this copy) and README for the fNIRS-only release (7 retained provenance files, data.tar.gz omitted), stated per-recording channel count (402 at 8.13 Hz), and scrubbed workstation paths in code/.
 
 1.0.17	2026-12-15
   - Update metadata date.
@@ -82,7 +82,7 @@
   - dataset_description.json: Funding added (5 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5061/dryad.gxd2547xn).
 
 1.0.2	2026-11-28
-  - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 1d43874a9b19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (the depositor 2026-11-08): internal paper-match directory (removed) (match.json: the facts-lane match made against commit 1d43874a9b19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/ notes (no longer in this copy) added: 10.3389_fpsyt.2025.1518762.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: CapManufacturersModelName, Manufacturer, ManufacturersModelName added to 373 sidecar files (descriptive fields stated by the paper); no value from the data changed.
