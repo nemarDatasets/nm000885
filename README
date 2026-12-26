@@ -7,7 +7,7 @@ The original source files (sourcedata/) are not part of this NEMAR copy: they we
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
 - dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- The associated paper (text copy in sourcedata/paper/10.3389_fpsyt.2025.1518762.txt) says: "The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
+- The associated paper (text copy in upstream release metadata (sourcedata/ removed)) says: "The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
 ## Original description (repository metadata, shortened)
 
 Schizophrenia is a severe psychiatric disorder associated with a wide range of cognitive and neurophysiological dysfunctions and long-term social difficulties. Early detection is expected to reduce the burden of disease by initiating early treatment. In this paper, we test the hypothesis that the 
@@ -109,7 +109,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/dryad_10.5061_dryad.gxd2547xn/: provenance, README, and manifest files from the source release (data.tar.gz containing excluded EEG and OpenFace modalities has been omitted from this fNIRS-only release; full archive remains at https://doi.org/10.5061/dryad.gxd2547xn) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- upstream release metadata (sourcedata/ removed): provenance, README, and manifest files from the source release (data.tar.gz containing excluded EEG and OpenFace modalities has been omitted from this fNIRS-only release; full archive remains at https://doi.org/10.5061/dryad.gxd2547xn) (see upstream release metadata (sourcedata/ removed) for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 274 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 294 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 261 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 32 outlier recordings.
@@ -145,5 +145,5 @@ The original upstream files that the BIDS conversion was made from (2 x .json) a
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-DirectNegative_events.json`, `task-DirectPositive_events.json`, `task-DivertNegative_events.json`, `task-DivertPositive_events.json`: BIDS root metadata, task event sidecars, and official `CC0-1.0` license text.
 - `sub-FEP01/` .. `sub-FEP21/` (`18` FEP folders, excluding `sub-FEP03, sub-FEP06, sub-FEP10`) and `sub-TD01/` .. `sub-TD31/` (`29` TD folders, excluding `sub-TD07, sub-TD16`; `47` participant folders total, `sub-*/nirs/`): `373` `*_nirs.snirf` recordings (`402` channels at `8.13` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `sourcedata/`: `7` retained upstream provenance files (see `sourcedata/README`).
+- `sourcedata/`: `7` retained upstream provenance files (see `upstream release metadata (sourcedata/ removed)`).
 - `code/`: BIDS conversion and curation scripts.
