@@ -1,3 +1,6 @@
+1.0.24	2026-12-26
+  - README: the paper comparison no longer refers to comparison files that are not in this copy. No recording, channel or event file changed.
+
 1.0.23	2026-12-26
   - README: scope stated as fNIRS only, with data.tar.gz (EEG and OpenFace) not in the repository; removed statements about a sourcedata/ folder that is not present.
   - README: complete overview, task table, unit caveat and a correct account of what the conversion code needs to run.
@@ -82,7 +85,7 @@
   - dataset_description.json: Funding added (5 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5061/dryad.gxd2547xn).
 
 1.0.2	2026-11-28
-  - Paper/report match (the depositor 2026-11-08): internal paper-match directory (removed) (match.json: the facts-lane match made against commit 1d43874a9b19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (the depositor 2026-11-08): comparison files, no longer in this copy (match.json: the facts-lane match made against commit 1d43874a9b19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/ notes (no longer in this copy) added: 10.3389_fpsyt.2025.1518762.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: CapManufacturersModelName, Manufacturer, ManufacturersModelName added to 373 sidecar files (descriptive fields stated by the paper); no value from the data changed.
