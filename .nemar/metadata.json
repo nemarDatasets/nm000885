@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing individuals and first-episode psychosis (FEP) patients during live face processing tasks. It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF). The data support multimodal deep representation learning and classification of early psychosis.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at about 8.13 Hz (123 ms sampling) during live face-processing tasks (DirectPositive, DirectNegative, DivertPositive, DivertNegative). Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. The release contains 373 recordings from 47 participants.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from patients with first-episode psychosis and typically developed participants during live face-to-face interaction with a partner. Participants viewed a partner who made direct or diverted gaze after watching positive or negative movie clips. The dataset provides oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF), and supports multimodal classification of early psychosis.",
+  "methods_description": "Participant and partner sat 140 cm apart with a switchable glass panel between them. The partner watched a 4 s movie clip, then looked at the participant's eyes (direct gaze) or shoulder (diverted gaze) for 5 s. The 9 s sequence was done twice, followed by 12 s of rest, giving a 30 s block repeated three times per run. fNIRS was recorded with a Shimadzu LABNIRS system at about 8.13 Hz, and light absorption was converted to HbO and HbR concentrations with the Beer-Lambert equation.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,18 +37,18 @@
       "term": "face processing"
     },
     {
-      "term": "Schizophrenia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
+      "term": "live interaction"
     },
     {
-      "term": "Hemoglobins",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+      "term": "gaze"
     },
     {
-      "term": "deep learning"
+      "term": "hemoglobin"
+    },
+    {
+      "term": "Psychotic Disorders",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011618"
     }
   ],
   "related_identifiers": [
@@ -75,9 +75,6 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institute of Mental Health, R01 MH119430"
-    },
-    {
       "funder_name": "National Institute of General Medical Sciences",
       "award_number": "R01GM135929"
     },
@@ -95,7 +92,7 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
-      "award_number": "R01MH119430"
+      "award_number": "R01 MH119430"
     }
   ],
   "resource_type_general": "Dataset",
@@ -117,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "54885d7fada3c731e76ebcf8f46ca335c332b1075d6c98c3457ad0d0c58d4f8d"
+  "source_hash": "31a9dbae481451001fcf9098df4f69d3543cb582bda7c8669222df8940adeaf6"
 }
