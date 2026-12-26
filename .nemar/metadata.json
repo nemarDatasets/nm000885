@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from patients with first-episode psychosis (FEP) and typically developed participants during live face-to-face interaction with a partner. Participants viewed a partner who displayed direct or diverted gaze after watching positive or negative movie clips. The data are oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF), and the study investigates whether multimodal data improve classification of early psychosis.",
-  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system at about 8.13 Hz while participant and partner sat 140 cm apart with a switchable glass panel between them. Each 30 s block contained two 9 s sequences (4 s partner movie clip, 5 s direct or diverted gaze) followed by 12 s rest, repeated three times per run. Light absorption was converted to HbO and HbR concentrations using the Beer-Lambert equation.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from patients with first-episode psychosis and typically developed participants during live face-to-face interaction with a partner. Participants viewed a partner with direct or diverted gaze after the partner watched positive or negative movie clips. The data are oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) from the public Dryad release. The source study examined whether multimodal representations improve classification of early psychosis.",
+  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system at about 8.13 Hz during a live face-processing task. Participant and partner sat 140 cm apart with a switchable glass panel between them. The partner watched a 4 s movie clip, then gazed for 5 s at the participant's eyes (direct) or shoulder (diverted). This 9 s sequence was repeated twice and followed by 12 s of rest, giving a 30 s block that was repeated three times per run. Light absorption was converted to HbO and HbR concentrations using the Beer-Lambert equation.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,13 +37,10 @@
       "term": "face processing"
     },
     {
-      "term": "gaze"
+      "term": "live gaze interaction"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "multimodal classification"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "Psychotic Disorders",
@@ -114,5 +111,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "72c376e7ed8fd602d6905f53c54080fb6858bd675939ca01e09404cccdf5ee37"
+  "source_hash": "85a1749bad3c2196a47c3ec9300e1c3779bdaf2b855b10062f79212f5a81a86a"
 }
