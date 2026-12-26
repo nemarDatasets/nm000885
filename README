@@ -164,3 +164,9 @@ The release consists of data.tar.gz (fNIRS, EEG and OpenFace files) and README.m
 
 - **fNIRS-only release:** `data.tar.gz` and its concurrent EEG and OpenFace files are excluded from this fNIRS-only BIDS release; the original `sourcedata/` folder was removed on 2026-12-25 and remains available at the upstream DOI listed in `SourceDatasets`.
 - **Hemoglobin unit uncertainty:** Hemoglobin units are declared from the manufacturer brochure; automated QC flags implausibly large magnitudes across the 373 recordings, so users should verify signal scaling prior to quantitative modeling.
+
+## Source conversion completeness and duplicate pair
+
+- **Omitted non-empty source recording:** This repository contains **373 converted BIDS SNIRF recordings**. One non-empty upstream recording — **participant TD14, Direct Negative, run 1 (2.0 MB in the source)** — was not converted into this release and remains available from the upstream source dataset; the other 42 unconverted source files are empty and are intentionally omitted.
+- **Identical source pair:** Two recordings — **participant FEP04, Divert Positive, run 1 and run 2** — are byte-identical in this release; they are also identical in the upstream source dataset (not a conversion error).
+- **Repository history:** Do not rewrite history; older versions in git history are awaiting repository-side cleanup prior to publication.
