@@ -159,3 +159,8 @@ The release consists of data.tar.gz (fNIRS, EEG and OpenFace files) and README.m
 - `sub-FEP01/` .. `sub-FEP21/` (`18` FEP folders, excluding `sub-FEP03, sub-FEP06, sub-FEP10`) and `sub-TD01/` .. `sub-TD31/` (`29` TD folders, excluding `sub-TD07, sub-TD16`; `47` participant folders total, `sub-*/nirs/`): `373` `*_nirs.snirf` recordings (`402` channels at `8.13` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `code/`: BIDS conversion and curation scripts.
+
+## Scope of release and unit notes
+
+- **fNIRS-only release (2026-11-20 denial note):** `data.tar.gz` and its concurrent EEG and OpenFace files are excluded from this fNIRS-only BIDS release; the original `sourcedata/` folder was removed on 2026-12-25 and remains available at the upstream DOI listed in `SourceDatasets`.
+- **Hemoglobin unit uncertainty:** Hemoglobin units are declared from the manufacturer brochure; automated QC flags implausibly large magnitudes across the 373 recordings, so users should verify signal scaling prior to quantitative modeling.
