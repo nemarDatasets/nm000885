@@ -1,5 +1,5 @@
 1.0.24	2026-12-26
-  - README: the paper comparison no longer refers to comparison files that are not in this copy. No recording, channel or event file changed.
+  - README: the paper comparison no longer refers to comparison files that are not in this copy; a truncated internal path in the provenance table and an internal note label were removed. No recording, channel or event file changed.
 
 1.0.23	2026-12-26
   - README: scope stated as fNIRS only, with data.tar.gz (EEG and OpenFace) not in the repository; removed statements about a sourcedata/ folder that is not present.
