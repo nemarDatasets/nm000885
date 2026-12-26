@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Deep multimodal representations and classification of first-episode psychosis via live face processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developing controls and patients with first-episode psychosis during live face processing. Recordings were made with a Shimadzu LABNIRS system and are provided as oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF). Four task conditions (direct and divert gaze with positive and negative expressions) were recorded across 47 participants, supporting multimodal representation learning and classification of first-episode psychosis.",
-  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling rate of about 8.13 Hz (123 ms) during live face-processing tasks. Light absorption was converted to oxyHb and deoxyHb concentration changes using the Beer-Lambert equation. The released haemoglobin values were converted unchanged to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from typically developed individuals and patients with first-episode psychosis during live face processing. The recordings were acquired with a Shimadzu LABNIRS system and cover four tasks (direct and divert gaze, positive and negative conditions). They are released as oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF). The data support multimodal deep-learning representation and classification of first-episode psychosis.",
+  "methods_description": "fNIRS data were collected with a Shimadzu LABNIRS system at a sampling interval of 123 ms (8.13 Hz) during live face-processing tasks. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations using the Beer-Lambert equation. The release contains 373 recordings from 47 participants (typical controls and first-episode psychosis patients), converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,12 +42,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "multimodal classification"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -74,6 +72,9 @@
   ],
   "funding_references": [
     {
+      "funder_name": "National Institute of Mental Health, R01 MH119430"
+    },
+    {
       "funder_name": "National Institute of General Medical Sciences",
       "award_number": "R01GM135929"
     },
@@ -91,7 +92,7 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
-      "award_number": "R01 MH119430"
+      "award_number": "R01MH119430"
     }
   ],
   "resource_type_general": "Dataset",
@@ -113,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "840186ab36aa9d1be990aeae603f5b15631e0b7d0aa87453e9bf18a5e39d78e9"
+  "source_hash": "c6657c89823a637c90b1ba4b1ee57b55a803bc89ceb10c19818f46963c3c5a78"
 }
